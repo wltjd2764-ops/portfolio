@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:43:16.788874+00:00",
+  "updated": "2026-12-13T09:27:11.831305+00:00",
   "categories": [
     "건설경기",
     "수주",
@@ -9,18 +9,333 @@
   ],
   "items": [
     {
+      "title": "현대건설, 불가리아 원전 추가 설계 계약",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IbHZ0alBwaVNRNXl2Sm0xTzhYVTFfVm9QOXhDRUdxNzdCVjEwamxOVEV0bHlpdUU5UE5CaGNSVFpJdEZQTnlfRUN4T0xuMHpDTmFhYmdzNmRMUQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-13T08:58:42+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "설계 끝나기 전 가격 써내는 체코 원전…추가 공사비 누가 떠안나",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ZVUVFZUtLSk01UVdJVTFuRkE0N29wdC1pUlpmUGEwQ0VtSk5zanZMd3NySDlVMFQ2aExGeElDU0stb201OUE?oc=5",
+      "source": "Daum",
+      "published": "2026-12-13T08:45:17+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "현대건설, 불가리아 신규 원전 설계 추가 계약… 본공사 준비",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ld00xa2pQb3hmbTNaMGk4V0FGOFJGeG9XbF9fdmtady10Tkc4NGRXS0xGS3cxdGU3bkhwN0dKM2c0SGIxZjFNWThEVXY4VmFmRE8yYVpNTmROY0RHQXYtVUlBSU1xS0w4OFE?oc=5",
+      "source": "천지일보",
+      "published": "2026-12-13T08:44:38+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "현대건설, 불가리아 코즐로두이 원전 7·8호기 추가 설계 계약…본공사 준비",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NYTNQS3lIRC12bTRkczhLR3JwWV9LQVdLbmFnekZqY3VtZUNhYXNLQ0VQbGN2Tk03cWw5dzM2RmdHbjBJMHpKanVhXzB0S3lRUFZpTG9uUUpMQXdFTHdodzBkT080MVRQaXJV?oc=5",
+      "source": "서울타임즈뉴스",
+      "published": "2026-12-13T08:37:32+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "국토부, TK신공항 건설추진단장에 김정희…5개월 만에 공백 해소",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xYm9QVUdLU05saU1PcE9RVnRWOHpncFUwZUg2bmF0OXhYQ1ZiQW00X3BrVEc4YVdRUzhsLUVGZE1CbS1hX0YxSng5eGlPd1V3bHJGekpQcGJnQQ?oc=5",
+      "source": "경북매일",
+      "published": "2026-12-13T08:10:00+00:00",
+      "category": "금리·PF·정책"
+    },
+    {
+      "title": "이재명 대통령의 불법 부동산 투기이익 환수와 주택공급 확대…자산가격의 정상화에서 국민의 실질적인 주거 안정으로",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3TzdBbUU2cVFkal9lSWh4REs4UkVLR29xU3ZwZkFDamdram1ybEZKZVkydU45V2V2OThMNWdCdmVKYXNKNS0tazJWdXFZbjVuTUxLempNeUhGRi1VOGpZNzY1aEh0R3FC?oc=5",
+      "source": "시사프리즘",
+      "published": "2026-12-13T08:08:35+00:00",
+      "category": "금리·PF·정책"
+    },
+    {
+      "title": "현대건설, 불가리아 원전 7·8호기 추가 설계 계약",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91WVNNc1VPWERxS2hOY2ZjZjBpZi1vQlVRZ3owUDl5bXRreDlTMGY3U09DVDZyUExkQmg5SGU0ekltSWJLNVdfSnd6SDhwMzUwNGhBUUVBRUY3OGltNThzc2ZSYzVVRGd0?oc=5",
+      "source": "www.ebn.co.kr",
+      "published": "2026-12-13T08:08:27+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "현대건설, 불가리아 원전 추가 설계 계약…본공사 수주 기반 강화",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jTzRsU294WjFpZ0YwSHA1ZjhUdlVza05EM1FiTTQ4VHNtOUktaVJGaU53YzhjdHJVdkJsQmJCR1hRb0pIMUVMWFN6OA?oc=5",
+      "source": "아이뉴스24",
+      "published": "2026-12-13T07:57:37+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "올해 폐업한 건설사, 5000곳 육박… 20년 만에 최다 기록 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkpDb01UVGJ1T2NrMm1ObjMzYlB3VjhBNnYxSzhOV0tsZ3IwZV9Wa0U4R1RlaEd5Ull2dFlLQUdaeTB3MDJGMEZtb0JWWW4zMG5VbmpQRUt2QmIyS2tDY2l6S0R4dzZPcUxJRnVNclFCVllMV0tiSjhtZDNYVkN1aHdaclZzckJlTEpIMEVmMEtlU1pvOUdXTw?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-13T07:41:00+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "현대건설, 불가리아 원전 추가 설계 계약…본공사 수주 기반 마련",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vZzF3RlhoSWtlUnRMc3BGNzc5ZTM0ak56U0xYeExQSDVNVTJuRUxqQlkwWXJha3diZW1PdHhQSUZFOGlmd1dZNGkyNWtzbFI1WHVtU3lyVVVBbm9EQ2FBaUJvMkJ1c0pUNmlr0gFrQVVfeXFMT29nMXdGWGhJa2VSdExzcEY3NzllMzRqTnpTTFh4TFBINU1VMm5FTGpCWTBZcmFrd2JlbU90eFBJRkU4aWZ3V1k0aTI1a3NsUjVYdW1TeXJVVUFub0RDYUFpQm8yQnVzSlQ2aWs?oc=5",
+      "source": "SR타임스",
+      "published": "2026-12-13T07:32:16+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "현대건설 불가리아 코즐로두이 원전, 터빈 공급사 선정까지 설계에 포함",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUWGJDN2dhOUdxQ0gxQzJ4SmlKYlVETTM1N2ZiMzRNdTZtNkowemFwN3V4UEtsSjNBd01LdUhWSC1mdmVJZWFtQnVZbzlCTDNWclFObklXVDRrVUN0RFBYMExrT0xhdw?oc=5",
+      "source": "제민일보",
+      "published": "2026-12-13T07:27:02+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "현대건설, 불가리아 원전 7·8호기 추가 설계 계약…본공사 준비 속도",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfQlhxS2s0bEF4OExEaFdrM1g1UmNIWTFFbmtGaXNabFVPaWZ5N2M2a1N6Wk9WdVo1SDNZRF93VjZCazFobk5OMTRLbnU5YXlUdDBnV21UNkVrdkVELVNYTVYtdjJ6MDFHT2dOZWktYm1WWWF4VUFZ0gF3QVVfeXFMUF9CWHFLazRsQXg4TERoV2szWDVSY0hZMUVua0Zpc1psVU9pZnk3YzZrU3paT1Z1WjVIM1lEX3dWNkJrMWhuTk4xNEtudTlheVR0MGdXbVQ2RWt2RUQtU1hNVi12MnowMUdPZ05laS1ibVZZYXhVQVk?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-13T07:20:45+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "이타미준건축문화재단, ‘2026 찾아가는 건축학교’ 성료",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhVzBuaEU0Wk5SZEhKSWozNm02YUN2Mmp3WDd4Zk5NUnB2U3VfLWI4UW1xdWN2ZlJYSWJoaEJkSU5XX2p1eHRZX3ZCSDdFVGNWZnBfb0hQTzlWYmxnU3c?oc=5",
+      "source": "환경과조경",
+      "published": "2026-12-13T07:02:00+00:00",
+      "category": "건축·설계"
+    },
+    {
+      "title": "\"건축사 가치 회복·수도권 중심에 변화\"",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vbE4yc0FrX3JHLWFXWE1vZE9HV0RMOVhiSGlOazdkV2hIWVJwRlpoV2lqVWxJTkFjX3c1aW4zVG1HSV9OOC16RU51X0tmMHpKa3Q0?oc=5",
+      "source": "무등일보",
+      "published": "2026-12-13T06:44:00+00:00",
+      "category": "건축·설계"
+    },
+    {
+      "title": "현대건설, 불가리아에 신규 원전 2기 추가 설계 계약 체결",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkem1XUDF6Wm1DbDNWSWxOa0FETFpuNnBJeTZCQ2pkNlFzUW1ZalhRWnQ3cWhtOGFwS3JNNnNDdVlyOFFrd2k5VHNrQzctdGVra3IxamNBWExjN0FBN21vQXJvSlEzSnJFdDFJWU5jaGpBcnRXZnfSAWZBVV95cUxOckhCUGVGZ1BMWU1ub09yVDg1dTdVcGZndWV4WU15TUdYZXdtclcwNGRyd1dZd0thUzBfekxCX0l4ekNMbTh0MUdUMGllNjRZTzZVU1hYa2NrYUNOY29uQzMwbFVRcmc?oc=5",
+      "source": "동아일보",
+      "published": "2026-12-13T06:44:00+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "\"지역 건설업체 상생의 길 찾자\" 대구 중구, 민간건설공사 하도급 참여 확대",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZdjBYS2tsUDVZNmtqbG5nRGNLTkpycGg3c2F5X0kxUUxlNTJFOUUxMzlMa0hWZktqWHYySmNfLU80T2hTR1d3em93ZVNQU18zb1IzRFJnWjlVV0VYb3NuR09tUDh5RWY1dlE?oc=5",
+      "source": "www.hidomin.com",
+      "published": "2026-12-13T06:27:05+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "체코 원전 절실한 대우건설···재협상도 재입찰도 ‘가시밭길’",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pUTA3LW1VenlZZ1pOX3RYSDNkR1RlalNCZ1J0WGdQSUhHeDVTUHJCd2s5eVVUUW5JNWNNSGx2NmEyaWhaRXZxY0R1TktQZG0yRS04aWdkcnh3OG1DbnNiZVo4aV8xQUk5U0lJY3lteUbSAXRBVV95cUxNNEcxRkFXZ2RnWnB3cUV2UEN1MllVYl9DdHZJY2t0X0RvZ1BENzhId0JRbFRpUWgyOTcwaHc1a29IM1d4TXdhUV9tVUk1U3ZoeWxabnJ6cGdXUFp5OWJtOVZETXdFUlJ2emk0cWJQRWZYdnFLeA?oc=5",
+      "source": "이뉴스투데이",
+      "published": "2026-12-13T06:00:00+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "[대전의 건축물] 월평동 도심에 자연친화적 독서 사색 공간이?",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51eE1SelpVQnliS0lvcEQ3YnRIS0xFRG0tQlBic1hpMHdxTElsd1c3Z2s3R3dTMU1lQmFWdy1vUE0wQVJqNjQ5eDNHb1dxUi1TaXBwRDZlSm1lQlpFWnNSX3NJVUtaQ3VxSnhPTU40RndhZw?oc=5",
+      "source": "굿모닝충청",
+      "published": "2026-12-13T05:58:07+00:00",
+      "category": "건축·설계"
+    },
+    {
+      "title": "현대건설, 불가리아 원전 사업 속도…유럽 시장 확대 발판",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MX3hpR3hLZzllT2d5RUE5MmNobmItOXRnNFBlWl85VEU1U29xSXJoNkxWdDBJMWxNMGdfeTdDeGhIVE1pV3o2SFk5M1preXBMQ2U2NlJ0N0EtQdIBVEFVX3lxTE9SckxxTUdySUszSTJyNnlYN0FhN01BOENiTHRmQ1BCVjh5YXJhbF85RERUY0w5VWZFNmhwRDhGVU9QVmtmZzdLdjVnTXNqckUxSzZ1dg?oc=5",
+      "source": "더팩트",
+      "published": "2026-12-13T05:42:12+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "우리가 살아온 도시와 건축, 박물관에서 역사가 된다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xb05iTUI5RVJXOTBOTFlhRGtuSVYwMTZBaUxiTENlTVFuUzVqTnlUQzJIVWFNdEFQR1NsaklUdllFRTE2MnhBM3JocnBZc3M0MnlLZ1pB?oc=5",
+      "source": "어반톡",
+      "published": "2026-12-13T05:40:20+00:00",
+      "category": "금리·PF·정책"
+    },
+    {
+      "title": "남북 노선을 따라 위치한 23개의 고속철도역은 부동산 투자 기회를 창출하지만, 모든 지역이 혜택을 보는 것은 아닙니다.",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN1FyRXlTQ3hqUXoydXVteVlTSUZjb0VkUFJHWUV3NlNwdjdMeDBTcGR4Tm5vcmpIWnVWc043OTJFSFNXSGhQVkZLN1pyWnRtZ094aXlvbjRzOWoyN3Bod0VlRk1LOGQyWktEVGk2Z2RNV2plTGtJUEpneW1RV0Y1Snh0UkpDWWw2bXhVTkFXZXZJSjJubE9nVWl1bU1wN0doSzNPRi1rbVhpYk4zYlFpTDNjQzY4NHV2QmNPWGUyREhpa1VsMHc?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-13T05:33:41+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "충주시, 대형 건축물 정보통신설비 관리자 선임 당부",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DWGhWSVVzRjdkZ09BdVAtQzM5ZDBEaExBbnZ2T3hCQzUybGtpU0lvV2ZvbVk0bEZ6VFRSRmVJOEpsT3gwZ0VLYy1vaks0RWhrTUFMQUVqYUkyaWRaNW9LRkhwdVBpenNCZ1JuOQ?oc=5",
+      "source": "충청도민일보",
+      "published": "2026-12-13T05:09:37+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "현대건설, 불가리아 코즐로두이 원전 ESC+계약...본계약 속도",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RazJLdWM4OVA4dWZRdHhtbGZwV09VWDlubGlnSzV5c1ZnMlVhMXhtTTJOX3lBMUEzaG90VnYtbzVyMVRKVVNWa2JrYXhPWFcxcXNtdktNM0E?oc=5",
+      "source": "더트래커",
+      "published": "2026-12-13T04:58:22+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "올해 건설업체 폐업 신고 5000건 육박…20년만 최대치 넘본다",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXbGxnb0p5MEVjZUdINlVaT3YxWFVMTjltWWJWOUtSVWpoSXhSd0tpaEY4bjkyOTNJLWlQSUtwYmhld09NcGd5VDBPaHcxQ3pUMVNvM1ZiWmQ?oc=5",
+      "source": "매일경제",
+      "published": "2026-12-13T03:52:44+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "현대건설, 불가리아 원전 추가 설계 계약…본공사 수주에 한발 더",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tWHVJNndfOXNCNXg3UEVtaUE4YkNLSFU2elJCUFZfeHN5VDVtdVNuRU5kbE1xX05GYjhkU1kyaVVUTVJaUGRRRWNrNEZvRWlQek1LTEx1MWNJM003MkZsRzdBTjQ?oc=5",
+      "source": "디지털데일리",
+      "published": "2026-12-13T03:37:11+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "현대건설, 불가리아 코즐로두이 원전 추가 설계 계약…본공사 수주 청신호",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHV0c1NVpkZUJOSVZaRWlFclY3cWxCSktBTWFqd242VW9USkd5U2VjV0gyWDRuTHd5LVJOYTFTYVk4a3pEdTh6emxjcU92SEI4UjhIWHJuRVhwMHU4VDhhaFF4em1YVXkyTklUUTR0UGtqQdIBckFVX3lxTFBHV0c1NVpkZUJOSVZaRWlFclY3cWxCSktBTWFqd242VW9USkd5U2VjV0gyWDRuTHd5LVJOYTFTYVk4a3pEdTh6emxjcU92SEI4UjhIWHJuRVhwMHU4VDhhaFF4em1YVXkyTklUUTR0UGtqQQ?oc=5",
+      "source": "메가경제",
+      "published": "2026-12-13T03:30:23+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "현대건설, 불가리아 원전 추가 설계 계약…본공사 수주 포석",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tQkdfT2JUcVZwUkFDYndZYmk4alE4MUtZc1pKMTR2alVGN0VLV3FaM2dtTlFNcGJKenhaYXlrSkJSd0F1YXkwVWV4ZVFBVW51dVRJME83OTQ2R1l5dTVLWW9yTnVLQ2hnb0E?oc=5",
+      "source": "https://www.moneystorm.kr/",
+      "published": "2026-12-13T03:13:53+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "영월군, 국도·국지도 조기 착공·고속도로 현안 해결 건의",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4VWFKNHNJZDJSVXRDUmJXek9pUkdaaVF4VXJYWEEtdGY5dkVyLWs5QzhSSTJweFJsNThOZV9aN2NLQTM4N0c4eVFHb3QzdDJUQmg0MzMtZVhzVXM?oc=5",
+      "source": "강원일보",
+      "published": "2026-12-13T03:11:49+00:00",
+      "category": "금리·PF·정책"
+    },
+    {
+      "title": "현대건설, 불가리아 원전 추가 설계 수주…본계약 체결",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43MEVpNERlYmYyVWROT1ZwX3VYNjRZX1ZxclhwU1RvQ0ZvUkJMdF9ET2hLc0JaTlNMenFIMWRVbGlTSzhCZ0cxNHhYY2JDZ1BlMk1TZkk5Mm56Wm5fZDJ6OFVSV2t0d1p0UDJ5TA?oc=5",
+      "source": "스페셜경제",
+      "published": "2026-12-13T02:49:28+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "국립진주박물관 이전 건립 본격화…15일 착공식",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0tTZkV5WnNrR1N4elBSNl9RdFRZaWFqeVh4RzZwMFhFdjVTc2x5bXZVem9qSEZtNmJTU2NlSE9QUWZrSW5XSTJ0VHZobzZDQlI2WkwteTBGSG9aYjFmRzdtQWIzNmlSNjJEekJqdFY1c1E0N2NxcllEU0RNd2hfRnVYb2NmampFUXRvY3ZR?oc=5",
+      "source": "국제신문",
+      "published": "2026-12-13T02:40:00+00:00",
+      "category": "건축·설계"
+    },
+    {
+      "title": "공사비·금융 부담에 불황에···올해 건설사 폐업 신고 5000곳 넘기나",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuZm5tbkI3WWxQZ2ppalFrU3Y2TDRSeWlNWHZfS2Jod19fdFlLQ1prTFQ3Q19GM3hfYm5mNHVOdDF5dHdQUWlrSHY3bmcycFUwU3Y3ZWVJZEd0cGM5NUhYbnpXejd3clo1WnlCelBkQWs?oc=5",
+      "source": "투데이코리아",
+      "published": "2026-12-13T02:26:51+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "지역주택조합 ‘강자’ 서희건설, 공공·정비사업 힘준다",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDSHIwVzN1VGsyUTByRTNoa3MyOTdTcExxdHR3eWp3MTVNZEhNWklzdVoxQWwzOERsQ0tTN0RlMnkyWjZVVGpMZ3ZfUm9mWUFhUjNUTk1FQ3hEa2dNRUI2d1U0QTIyNk9VRF8yZ0tpVdIBc0FVX3lxTE55UnFvSXNGRGw3ekZ6VEh5eEwzU3FmVFVtRnBBeDY3aVRjUERvcnZIdjl0TzZ0MVBJdDJHMmVBOGZKbWk2X05qRzYtOFJqbTBUUTlSVkwydHRvODY1bU9ucWkzeVN3QllST2pZUk81RHA0d3M?oc=5",
+      "source": "데일리한국",
+      "published": "2026-12-13T02:00:00+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "건설사 폐업 신고 4918곳…연간 최다 기록 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YVHJCdFlWaXctX04xa21MMHZUWnVUOEFfeHpHUzB3VkxOMy1kMFB5eUdSeHlLTUlnVFQzYXhuMnp4UW9qNVJocmZtcnVEa1VmZUxiVlhEc2NBTzd6Q2RKTUNMWHlXNjB6YV9ZOA?oc=5",
+      "source": "스페셜경제",
+      "published": "2026-12-13T01:35:20+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "박닌: 학교 건설 사업을 예정대로 완료하기 위한 노력.",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYzc1cDZmUE1qVlp5dGlFSldwenVNQkZVZm14MndlSThjdndhWTVYNGJKZnQ5eUE1ZThWVmhTbjV0dHVEQUlYVklTQ2U4eDNxNDR3Rlg1eHJPclEwczFwZ3pHYjZ2UmxiZTJmbnFJQXBmeXFPclEwdldWeEFfXzlOaHpNUVFocEVfRW9xNHZER1FnQW16cTBn?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-13T01:28:54+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "현대건설, 불가리아 코즐로두이 원전 설계 추가 수주",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDUyX0x6ajA1WU5SaGRYMno5ek1EMXVkaWpqWDBDalFVZWtmUGpXZ0ZKSDlPOVBRdGI5R0FfWEotRlBJR29mWFY1VkV4YWhyRG0yanc3Q2JmempWbi1LTWV6cjNkSXYtQmY1dG4wNy15OXJFdGp1akJRZVhvMXNtSlVSS0xyQ08y?oc=5",
+      "source": "조선일보",
+      "published": "2026-12-13T01:23:51+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "LH가 시행해도 건설사는 골라 간다…공공주택 수주 온도차",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TbHQwaU0yNU9FdHV6dlhHQ3J5T2x6QVdWWVN0RGNmZ3p0dlpHS0tPV0tZVmZuZ1hOQXZPNExrRzk3RHVjYnVhcHpsVmJHbHNYX2hCT3Z2UjJjRkw2aXB4cQ?oc=5",
+      "source": "메트로신문",
+      "published": "2026-12-13T01:12:31+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "현대건설, 불가리아 코즐로두이 원전 7·8호기 사업 본격화 … 본공사 수주 기반 강화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MZDF4V3FFdFQxd1BUaktfZmFReEdFOTVsR21yeUVkemJ4Q1VrclY0TGRCOFhkaUdYSFQ2el8xdER0MWNYMVFPU3B3cTZfaDBmbVA2MVNBNGYwTFVTUFBicmo1azNhTWVFcXdhUA?oc=5",
+      "source": "워크투데이",
+      "published": "2026-12-13T00:52:00+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "현대건설, 불가리아 원전 추가 설계 계약…본공사 수주 성큼",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQcmM3ZDAwR3h4RHVTak9uamVad1poMXYwRUtKbE53d0xQOVlfQTVBcUF6M3FrT0loREc4RmlrQXBLUVRQV0podS1DWUNEb2lkQnZQMUJ0T0lhUU5mN21QRHNoejB6LTlzWW5jbUY5dUo?oc=5",
+      "source": "신아일보",
+      "published": "2026-12-13T00:46:56+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "건협 경기도회, 경기건설 비전연구 스터디 개최",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiZ05lSXVMLW04ZU53N0tjUTNNN3ByRzZVWVJlNE0xYk1mUERRT1hFbjI1UmMxV3JURTlXcHZma05pdXVTMnBmUFp6NExTcHVmMGFKVURKNEUzblZBRHBKWE5ob013VnlULWRBeXplZ0hIY3c?oc=5",
+      "source": "대한경제",
+      "published": "2026-12-13T00:44:40+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "현대건설, 불가리아 대형원전 추가 설계 계약…본공사 수주 '한 걸음 더'",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0FMNDU3NnF5Y3dZc1FLdUVKSS1nSkNUMTZIejlnS0wwYVIxcmJJWnFFN3VTY1RyZkp2cGpLbU9BX3dMSVBxWVk2NEFZMjQ4eHlsT1djN0U2aUl3aGpBRlQyMWJQdElVV3AzQUxSMXJkZlpZSzFDbnJzNnQ2YWJmWURlR1U?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-13T00:21:31+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "현대건설, 불가리아 원전 7·8호기 추가 설계 계약…본공사 수주 발판 마련",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xRGJkV1c1MW1QamlwM0FyV0tacXRiQWN0VDlTc1RGVXNoal81M090LXlXTXNXNGlMMzJ1ZlZaNVhLQkdxZXBacHo2SENuWERKNE1FLWlZNXU4TWR6c1FkZ1lrVzFhWEdqOVdmZ2l30gFyQVVfeXFMTzFDbDRiZDlTaU1UQ1BJbGcxTzlRd3NjalowcDEwdERvaEZ3SEJMNWtHMXU0Y256aXllX2lJWWdLcmNCZC0xODB6YUkzYUFFQ1U2a1JFd0pjWE1EYnBIMi1sRmdzcFF2Q01ZYmNBaFMyLWNB?oc=5",
+      "source": "팝콘뉴스",
+      "published": "2026-12-13T00:06:33+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "방수 라이닝 및 장비 시장 2035년 전망: 수자원 인프라와 차수 수요가 성장 견인 - 뉴스 및 통계",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLWcxQnlTblZrcE1BLUt5YU9ib3VTY0xEYnhUTEd0QUhZbDAtMEFscW1UcWRJY3hrRmJrN2g4cklWMFloQXVuNXFWZUc4SmctRDlybDYydE45VlpscWF4SzAtRXNhOFNrQmpxeWlndHZQUXkxVmh5N3RPV3J3dnNGUW1UaGV3NUtJMklmZHRvRUt5d3I3emJYMEJqbW5qdWl2NUFveWZHSk1melA2VC1mOS1xS254UERoNVBMQnFndFRoZ2hmVTdIclZfQm5CMW9lTG84WG81djAzX1E?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-12T23:31:06+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "올해 건설사 폐업 5000곳 육박…20년 만에 최악의 한파",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ocHdPVFZkN1Z3X204YnRDa2tFN2I0cmRpSjEzLXl5RFhLa3NDelVMNkVvektMYVp4WTdSNnYxX3AwUUV6RzQxTW50cEtWTlNocFp0WnRQQy1UWjEzbGJ6b9IBeEFVX3lxTE83WTV5VGl6ZjNSNTZVdjVrTDB0LXAwS1VPeWFsRzV0OURPSTczSE1ONU9lbm5ia2xzbFhWdjFjaW1sNk56LTI3NnlxNWlPMWVBZUVxXzlZVWV6UmRvU0t1TEZfRnpmLVFleGZXNFRYQnMzbzBWajlrNA?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-12T22:00:00+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "건설 불황에도 '일감' 늘린 중대형 건설사…중장기 매출 기반 강화",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUEZFM1g4bldxZXRvVlYxRWluUUtSRFJMQW8xdXVYRW9KS0JSMEJpN25XbmtFN0lnc0Z2SU82bzlldDBfWHlYOER3UmdBU21GS09fYmYyWlgzeExUc2VycUNWcm1vaTM2OG5sNDVFZi1xR21fcFlwZDY4dGFvdDZkbjhIc0w?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-12T22:00:00+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "지아라이 행정 중심지 진입로에 들어설 고가도로 설계안이 공개됐다.",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdVR6a2xiTkpuZkJFb3hIREEzZmI4U0d5ZFFUZjhoNXJlSVVEN1RtVExMTC1kQXhtdzl0UXdsWjhKRkVCdTI3V2U2UV9GTDdiQi12SjRzMHJqQUtVNk04MlQ4dEJWd1hnRHRHNTZoSTh4ZnFFYWZPNHdlSkdmekpmN20xWGtXcXNjS3VmSDJBdDNtV3ktbWpr?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-12T18:16:20+00:00",
+      "category": "건축·설계"
+    },
+    {
+      "title": "서울 야경 명소 5곳, 입장권 없이 만나는 세계적인 건축 거장들의 작품",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNXNCYnAzNVM0QmMzQ29WNndPbTFhWUFtNEViUXhHLTNWX215WGFoNjFaR2lnYXNPN1lGSUJZc05pUTExR1hFSmRmQ3NOcWR3bzUzUEpXRVZVQm5sQjhVaUJmSWt3Q1A0cDZuR195TXgyMkVqNGJYNkVva0VySUp4ck9RNDk2emgzVmd3cw?oc=5",
+      "source": "여행레저신문",
+      "published": "2026-12-12T17:42:54+00:00",
+      "category": "건축·설계"
+    },
+    {
       "title": "의령읍 단독주택, 경남 우수주택 선정",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84UmMxWW9UbFplbEZ2Mk9LdF80SktXMHdKci14OHJMOVlNNTV3Tm1CNFAwbHF1Q3RiTDZHYVd1ODZkd1lvVXhmeTFwa1RNTm12dlJjZXNEY0pINllWTUs4bkRQOVhBb2pGcGNUTEZn?oc=5",
       "source": "https://www.newfilenews.com/",
       "published": "2026-12-12T07:23:17+00:00",
       "category": "건축·설계"
-    },
-    {
-      "title": "대우건설, 목동에 첫 '써밋' 깃발…목동8단지 재건축 수주[기승집땅]",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10SENUeWF5MVFTRHhkN0F1aS1kamNZN25YLTNPYUNBOWxjXzVsOWVhN3pHeHJkeWNHLWQ2TEs0NFE5SWc4WTY2RHZtSnE5NE1rYTVvT08xYmJlOXU1ZGxN?oc=5",
-      "source": "MTN 머니투데이방송",
-      "published": "2026-12-12T07:02:55+00:00",
-      "category": "수주"
     },
     {
       "title": "독일, 재생에너지 개혁안 의결…보조금 축소, 전력망 건설 가속화",
@@ -37,11 +352,11 @@
       "category": "건축·설계"
     },
     {
-      "title": "완주군, 건설경기 한파 뚫고 ‘농촌주택개량’ 4동 연내 준공 결실",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JR242V1VESEM0LVNkTFE4ZzFYTnBUbGRIVVg4SkMyQnctak5SWGlPSHN0TkttWmVZZ3FQRHF2N2VTTFdJQmxvbXdMSUItb1dIbV9oX2tZSVRrSEI2ZkVkbjZoSDg4N3R0RmRR?oc=5",
-      "source": "전북도민일보",
-      "published": "2026-12-12T05:45:00+00:00",
-      "category": "건설경기"
+      "title": "\"1월에 하면 늦습니다\"···13월의 월급 키우는 12월의 절세 작전 [머니설계사무소]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKNjFXQ0Q1VldVMUFnVWR3SFRHbDBsLVhiUGN0VE1TYnNjQTNoOWYtYmZWbjVYazlILS1wWUtobUVreVAtTXJ6endIWnk3X0RjTTJLWEtjdlZTdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": "2026-12-12T06:00:00+00:00",
+      "category": "건축·설계"
     },
     {
       "title": "껀토 2교 건축 설계 공모전은 하우 강 지역의 독특한 특성을 반영하는 디자인을 추구합니다.",
@@ -51,55 +366,6 @@
       "category": "건축·설계"
     },
     {
-      "title": "삼성물산, 광주 신가동 재개발·체코 원전 시공사 도전",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LU1BsOEd6ZHZqY1Q4ZG5FcjRSSFBzeUh4Tk5weGs2ZEFEYkpsN1I1M0pxeUlhQkRlQ2xSd1hNTF9GY0RHRjI5X1JHNA?oc=5",
-      "source": "재경일보",
-      "published": "2026-12-12T04:03:08+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "팜 리버는 웰니스 어워드와 EDGE 친환경 건축 인증을 획득했습니다.",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcEpIcVZFbl80QWhDMmc1bmVTTW1kT2cxUWdKb3RGSldvYUhRVG1GeVBFUzlpZjRaajFOLUpJWnkyc0xzdmtleW5NZURVbWxSMGJxZ2lUNVdoZGtCczdtcjRQTXl2RFlvZHI4N3dXcW5IdWZpRVNrSlJXMzlFcDdrNE4wYmhUYzlBenV6NDFCQUpBVWdPUnRNOUNpRFE?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-12T03:09:15+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "수주 가뭄 속 포항 초곡중 입찰 경쟁률 493대1 ‘과열’",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxckZPSlVoSmkxTU1PeEFlcTJwZ0k4djF1azhhejFsbmNETll3ZkJLOFRGOTRfYnU3anJZYjFhY1dvTGdidlkzWDBtb1o0UHFIb3BiQzFDZG1WQQ?oc=5",
-      "source": "경북매일",
-      "published": "2026-12-12T01:12:00+00:00",
-      "category": "수주"
-    },
-    {
-      "title": "캐나다 달링턴 SMR 본격화… 1억8550만 달러 기자재 발주",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5henNNbEdNYUdTd3drMWU4d3RfMlhyejZwNjJnR1JhaURjbGsyaHNBTi1pZmhobDRkTnVHNkJuOFN2cTcyUV9RT1pCTHNESjVaYmdCeVh3d2VTcEVfRUZ3eHRPYmI?oc=5",
-      "source": "에너지안전신문",
-      "published": "2026-12-12T00:50:12+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "영국 원전 4배 확대에 172조 원…한국 수주 기회 열리나",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45RU0zZDh6UjU1bG54UmVKSURnaW9ZWk1lek5rVzJOZVpueFJTZEhDUXdrR2dGYnlUZ29sNEhucnh3M2VMRy13Ym1Hc0N6anZoTG1fX01CQWpyZ3hFdi1NY2FneHo?oc=5",
-      "source": "에너지안전신문",
-      "published": "2026-12-12T00:16:17+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "12차 전기본 원전 공론화 개막…2040년 비중 32%p 격차",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDblRJclhKcVp5VXpaUEFlM0ZqWm5Dc0Zxamg0aGI1R1llSWFUVnJRdmZVN0VXYk9WcTlaNThYc1lVQl9iTXc4NWlVMk82aVVMdXVMN0lGMUxuTWhZMGtGY3M1MFg?oc=5",
-      "source": "에너지안전신문",
-      "published": "2026-12-11T23:41:00+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "美, 두산에너빌 기자재 공급 ’테라파워 SMR 프로젝트’에 800만 달러 수수료 면제 By The Guru",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ESXRZYmEwejR3VUNhMi1XbjB2T3dQY0lSTWVQR1lhNi1NYXp4M0g1bHpfRjlndUgydFFzMzlxbDNXNVpOMk9YNjZ6eWR4TUlmYW9EQnUwZ0EyMHZ6dW9WMmZJLXhHZlo4STlyWkVPMms?oc=5",
-      "source": "Investing.com 한국어",
-      "published": "2026-12-11T23:11:49+00:00",
-      "category": "원전·특수건축"
-    },
-    {
       "title": "'아파트 한 채 값을 왜 화장실에' 논란 딛고 국제건축상…구청장 뚝심 통했다",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93WWh2eHQyNFpIbHR5X3BSano3a1NTSml4WlloUm1YRWIwVDY4SlJqTmhJRjJRQXlIU215VmZuTEpfaGJidkVvQTlBdmhYQ3B4WjVKT3lqX2R5Y24xMjVv?oc=5",
       "source": "뉴스1",
@@ -107,53 +373,11 @@
       "category": "건축·설계"
     },
     {
-      "title": "현대건설, 불가리아 원전 설계 추가 계약…내년 본계약 추진",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92dDE3SFNSVDdOM1ItY1Y5aExqSG9kTEZxa1ctdkxjQjhzQ2RKSkxmWDh2S0kzR0RHR21VUGpZc0p3bnZiUl9YVlhpUGp0YzBMZVpJ0gFTQVVfeXFMT3Z0MTdIU1JUN04zUi1jVjloTGpIb2RMRnFrVy12TGNCOHNDZEpKTGZYOHZLSTNHREdHbVVQallzSndudmJSX1hWWGlQanRjMExlWkk?oc=5",
-      "source": "KPI뉴스",
-      "published": "2026-12-11T23:03:57+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "AI가 삼키는 전기…해결사로 떠오른 '미니 원전' SMR",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iaGxGWndGanV2U291UVRnX0xGb21LUy1SV3ZKSHJjQnlvTC1UNXZ2eWV3a20yY0dNeW1KcXlib003VDhqeDB6MFRLaEhXUWJLT3ZBMg?oc=5",
-      "source": "DongA Science",
-      "published": "2026-12-11T23:00:00+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "현대건설, 잠실 장미아파트 재건축 수주 본격 행보…한강변 랜드마크 노린다",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83ZEp6a1BnU2tZYkhaWXdySWpHYy0yZFI2M2l5V3ZiUmc0NEJ0Rmh4bXc3SGlwWllsSVdLMUtkV1FxS0pZdnFhRFAwc1Foc3QwR2ZnOGdwTEJOazhIOC1VM2I4U2plYXAwX3c?oc=5",
-      "source": "뉴스티앤티",
-      "published": "2026-12-11T22:45:42+00:00",
-      "category": "수주"
-    },
-    {
-      "title": "현대건설·웨스팅하우스, 불가리아 원전 2기 설계계약 연장",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zdnZLRzB6VjVUUW1uWDZWWUtoOWZLUjRpVEFKV215Vy1zTG9RdVBhdkx0WW9qbFNCbmtDdFpsUzBwakM5RzVYNHFyZUtjVHF3eWJVSXBxY3hDcmhvLTM1Y0R2SXY?oc=5",
-      "source": "에너지안전신문",
-      "published": "2026-12-11T22:25:54+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "원전 콘크리트 연구자가 만든 로봇…건설 시간 50% 줄여",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jNWYza2dkd3ZoRXlMSl9NTWpVZlFBcENSQ1RIZjVJc2h4VzVTbDRlRmhDZWZueWNjTlhTWEo3RFlFRmJEajczRVVMZUhyMW00R0UycHBYNy1xWEdGR2kxTW8xeGE?oc=5",
-      "source": "에너지안전신문",
-      "published": "2026-12-11T22:03:43+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "“이런 걸 하고 있었어?”…‘흥행 저조’ 원전 공론화, 뭘 결정하나",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWUURxVHdqUnphcnNnaFJQZ19idUlRLXF3Mk5vdjZSTlVUTk50dHZIXzlzbWRLa0Z4eE5zdGhNVGE3c0FJc0pQU25JbWxiSl80WWxyUE5mM3NkNGEzRS1N?oc=5",
-      "source": "경향신문",
-      "published": "2026-12-11T22:00:00+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "현대건설, 평택 분양·잠실 재건축 공략",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wR20tTVIxZm1qOEdPcXB4eG9PdmJ3MEI4cndaZkxmU3p3cGxvM01BeW00SE5ISnhueG9rc1BFNGtGWkczZVc3QldLWnhVZkJwSFJFTXpwbjdwc1d6MjZYcmZ6Mk1pRlFQYVo2bkR2aWlsQ1Qw?oc=5",
-      "source": "파이낸셜포스트",
+      "title": "건설업계 폐업·인력 감축 한파…AI 데이터센터서 돌파구 찾는다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jdGhLUUVMZmlkbDA0M3BhWGloZlRZbXRzM1BBekNBVk1TaThCbExnMkZoRzhvS3VCNGxuOVpNcWEzWmpQNlNsUFVVVEZNWXh6eUE?oc=5",
+      "source": "노컷뉴스",
       "published": "2026-12-11T21:00:00+00:00",
-      "category": "수주"
+      "category": "금리·PF·정책"
     },
     {
       "title": "오바마 대통령센터 설계 건축가들, 미국건축가협회 최고상 수상",
@@ -161,27 +385,6 @@
       "source": "시카고 한국일보",
       "published": "2026-12-11T18:11:30+00:00",
       "category": "건축·설계"
-    },
-    {
-      "title": "중부하용 석고보드 나사 시장 2035년 전망: 전문 시공 수요와 건설 경기가 성장 견인 - 뉴스 및 통계",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQWl3S0k4elU0c1NpZGpDNGdlT1U4ZU5PSEZ0RGpfWG8yRW9mWXUwVHlEYTBXbGpET2s4RWI3WjBUcW5xSmVUUEFhMTk1cU9lRTVEN0laZmhTQjdTZnFJMW5aS3pMalBmcVJZNHhILVYySW5uakhoZnhDVXdKTjdLOGVUMzJLUFhKZ3hjNDBMeWVxSGVNOGdkaVY1Z3MzZm9IUWNjQXFISGFuMUpMc1JuZDBkYXZVekw2cjNmb2c1TTNlWlF0ajdWazNRdVJ6b1VxS3pRY3Q1aGJHQ2drVW1yLVBkOUZCUmJsOV83S1o4Y0E1dw?oc=5",
-      "source": "IndexBox",
-      "published": "2026-12-11T16:31:05+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "10월 민간 건설수주 117% 급증…상도·압구정 인허가, 안산 토목 발주",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45ZXphQkJxMk5peDFOOE9Ua2xMTGlyTU5hVzhCTkt2eHhHdU94bWJVam9ySzQyV0stMXNTSmtxQmozMl9RMUpkajBQbXlXYS1qUEg1UFBDMG96SEhmVmtNeXY2TUNiaEZT?oc=5",
-      "source": "녹색경제신문",
-      "published": "2026-12-11T15:51:59+00:00",
-      "category": "수주"
-    },
-    {
-      "title": "현대건설, 불가리아 2200MW 원전 추가 협약…'기술 설계' 속도전",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82dzBqZ2oyTjVFSERtSjhXT3JiS09SVTl2bmFNQXNBYXZXM25SLXd2b0hmR25oNkJnQjZMV0xRNW5USTc1aU1CSjZKaElVam1zRTRLWVRkWTZBcmEzMTQwaUNiM3hteTdQY2xv?oc=5",
-      "source": "한국신용신문",
-      "published": "2026-12-11T12:14:00+00:00",
-      "category": "원전·특수건축"
     },
     {
       "title": "[인사] 국토교통부",
@@ -198,53 +401,11 @@
       "category": "금리·PF·정책"
     },
     {
-      "title": "(공시) 대우건설, 고속국도 공사 약 2,076억원 수주",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBVXBWSm1zZGw2Sko1R2pxN2E0VDRkWmpNcVpCNWN4UUxkWlVhLWxqeFBjNktNdnFRdENDZDE2Tnc2TU5YcFItNG9ZTnBxODhPTVdBdS01RFJRWVkzQ0pqakhRcXdNTFJrM0E?oc=5",
-      "source": "한국투데이",
-      "published": "2026-12-11T10:10:53+00:00",
-      "category": "수주"
-    },
-    {
-      "title": "현대건설, 잠실 장미아파트 재건축 수주전 본격 돌입",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZMUFHVzlzUkhKZXBmQWNaSlhhd2VhSFREdDhUaFluSFNKMnRzRmUtMUFGT1FwVXc4NEg0SzJ6REZmaTRhTUZQLS1KcThjSUFZY29GNVQ3RGo3aHZMcU9OTTZyUXk?oc=5",
-      "source": "매일일보",
-      "published": "2026-12-11T09:54:07+00:00",
-      "category": "수주"
-    },
-    {
-      "title": "대우건설, 매출 2.58% 규모 세종 안성 고속국도 6공구 공사 수주",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TRldSZG85Ql9FcHNUWWxtRGUxSkk3enBmc2VuQjNzeVpNTWlGbGhmb2xmQ0UxWFlwX2JqaTMtOC1maVBRRW9XbF9NVDJrRlhGblZ6WjF0c2xNN1FTYmtDZFVlOVJYWTRCUmVwUjY1YWlTQQ?oc=5",
-      "source": "톱스타뉴스",
-      "published": "2026-12-11T09:20:37+00:00",
-      "category": "수주"
-    },
-    {
-      "title": "日 도쿄 ‘몬 다카나와’, 세계적 건축상 베르사유상 특별내장상 수상",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYVDFMSlo3SWVDZllqbTdlNlY5ZDk5RUxEd0RzbVB6VXMwdmp4aUswMEkwS0pNYVI0dVZfOWdDSnlHX20xQkpzYjZGQUlBVkFXazR5cWFzRW9NdzRuZ25QZmtXRHdxeFhTcVJGNg?oc=5",
-      "source": "재팬코리아데일리",
-      "published": "2026-12-11T09:10:23+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "올 수주 목표치 초과 달성 등 극동건설 성장세 견인",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRbkduckRnRFduYmhxWFJLeWlLMVZ6eEJtY3ROUTJnVnF1clVmR2RjNHpQeHhrY21ucXgxcnJXc3hRTmlIczZxeTlLVXUyVFFJVUl0akZVTXRpQ1lqaWNKelZEeTc5R28?oc=5",
-      "source": "제주일보",
-      "published": "2026-12-11T09:08:00+00:00",
-      "category": "수주"
-    },
-    {
       "title": "탈세 수사 받는 현대건설, 완전자본잠식 힐튼PFV서 수수료 2114억…이지스·신한 거래 관리도 도마",
       "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQdTYtX0JZMWRHQUg0bHMzMTRNU2p6d1RSV1FxclJpRlhkeWZPRWIyOHo2ZXN5bGlqbE5LNHozT3lvekpCem85WDlYZ0ZJcHJyU2tneVdrSldiM2ZZN1RndjNEVUFlSUxxd0ZpanJrb0JKLTY2SU9hU3lwMlI4c0tsTUFSWHZtczBhdVg2blFFcU5OM3ZwcEdNTDRpNkhXa2JRZTZpbEZSY1RMUVNMa0M1Q0JFc21sQmNmSjJGdFhZV3ZMVXI3c1ZIVVI0OGtIR2F0TmNXMVlHQXRqa1BrY0JjT0RjSm1HemdZV2plWWdrWFkyQnpSU1BKakFuUng0U3ZkWnFZWDZGZGtaMmxBWFZxcDBQcDJYTU1FUUctSjdxUUk2VkNPNk9MV0pGdEVnOUJRaUFGQ0U4UzUtdkxuaDNfbllzWQ?oc=5",
       "source": "뉴스필드",
       "published": "2026-12-11T08:53:04+00:00",
       "category": "금리·PF·정책"
-    },
-    {
-      "title": "현대건설, 5129가구 잠실 장미 재건축 수주 도전…한강변 랜드마크 선점 나서",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zM3lHOUZEeWV5MEJMc1BYem00R2x4VHVsR2psSW93Y0dWYWpiOGNkbGk3MHFOV3paZjN1Rm9FTExsOG04bzIyaUlBTmNHWG1SRVozbmh6QVpHbEk?oc=5",
-      "source": "에너지경제신문",
-      "published": "2026-12-11T08:46:22+00:00",
-      "category": "수주"
     },
     {
       "title": "[허프 생각] 지방 건설사 줄도산 위기에 공적 PF 보증마저 수도권 집중 : 정부 지원책 손질해야",
@@ -254,34 +415,6 @@
       "category": "금리·PF·정책"
     },
     {
-      "title": "건설업 일자리 11만개 감소…통계 집계 이래 최대폭",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2TGpsWEQ2dnV1aUE2RXVHUENFQ0lSUktCQkUwTVdnVW5xajdsdHAxQ3NPZnB6MDY5cy1Bb2FibzZCWTlnd1VuRk9TNHIwTDcyWElVNmlTSnZzVVJ3RGFiZ1ZNaGdwdkU1R0NEVg?oc=5",
-      "source": "기계설비신문",
-      "published": "2026-12-11T08:26:27+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "대구 중구. ‘민간건설공사 지역업체 하도급 참여 확대 간담회’ 개최",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fc0c2ZUNha0VIM0tOUUFJdFZfMzhsUlhWSkxKWnN4dVJRcVVSVkd5YldVb20tLVAwT1lBejdvRWFpX25nbU9ZTUJfcC1icW9fTkZoS2VWMUtmcmNOMmh3RDBPTEF5dw?oc=5",
-      "source": "데일리대구경북뉴스",
-      "published": "2026-12-11T08:24:32+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "뉴스케일, 루마니아 SMR 사업 결별 선언에 “계약상 의무 다했다” 반박",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15ZmZKeFhZVm9wX0lNR3ZrQW9fOXVEckxsMXRHQ21PTlNkNEVEb1F4ODQtSnhXRlNsR0pRVFNONXBhY0xOY1ZQeU5LamEyWHlHcE1VenY3cjFDOTUybUppNVozbHQydw?oc=5",
-      "source": "인사이트N파워",
-      "published": "2026-12-11T08:23:39+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "지난해 일자리 24만 개 증가…건설경기 악화 영향",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WdldGanI2SXNsWlYzZlp5ZDlTZ2lVbXRva3VwT0RlRDgwdjdkT01iYWd6bWZETmlSMG5FTzlobW5acEFpdDlSS0N3aUloRG9UMVpTMWZHcHo4VDRxLWRiQXM0T0VEZ3c?oc=5",
-      "source": "연합뉴스TV",
-      "published": "2026-12-11T08:20:00+00:00",
-      "category": "건설경기"
-    },
-    {
       "title": "[인사종합·11일] 국토부·중기부·경기 양평군 등",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SazlrM2hmOUZaMEo4TllzaE52dmFIMUlSUE5EeWdXZ3lNNkp5eHRQRkhjOG9FVGdpb2ZxSkJxUnV6ejhnZTU4d0ZjZGhpNHBfTmNDNDh6Uzg4T2Z3RU5oTlE3bzR5bzVZcVJfdGZmODAwbHfSAXNBVV95cUxOUms5azNoZjlGWjBKOE5Zc2hOdnZhSDFJUlBORHlnV2d5TTZKeXh0UEZIYzhvRVRnaW9mcUpCcVJ1eno4Z2U1OHdGY2RoaTRwX05jQzQ4elM4OE9md0VOaE5RN280eW81WXFSX3RmZjgwMGx3?oc=5",
       "source": "세이프타임즈",
@@ -289,144 +422,11 @@
       "category": "금리·PF·정책"
     },
     {
-      "title": "건설업 일자리 11만개 증발…경기침체에 AI 전환까지, 신입ㆍ중장년 모두 '한파'",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiQXlrOUlDcnd2alJsbnB3QWFJcFR1a0MyRV9BWTNNMW9oV1hDSEVDNXlNcTBPMUwya2c2UTV5aTRGZE13NkpFZzZrdzI2cWxIWWJGNlRQQzU3dGxSMUVwSy01N3Q?oc=5",
-      "source": "https://www.ppss.kr/",
-      "published": "2026-12-11T08:12:50+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "현대건설, 잠실 장미아파트 재건축 수주 본격 시동",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kZ0NLanhMcXR2VE5LN00yNHVCWDFWZUtiVWphNkllSXNBc2YyM1JvTzZpYkZZRGNxTFI4UlVKQjB3YkktUVVfQzFLTUY3NlNVMUMtWEVBbjZBT1RGeW45QUtxSkpqRFpQOFE?oc=5",
-      "source": "뉴스포스트",
-      "published": "2026-12-11T07:51:14+00:00",
-      "category": "수주"
-    },
-    {
-      "title": "삼성물산, 광주 신가동 재개발 연내 수주 가능…누적 14.9조 달성 ‘눈앞’",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NRGhQZElfUENKYlpSY0s0cC03UkpuR0VaX2xVQ2xvT0U3YlJWZXZaTmxfWU5fbVNSSmx2dnp4VmdIUTNLOG5vakFlQUx6MGFUN2d1dWlBSkk4QjRqRHNr?oc=5",
-      "source": "MTN 머니투데이방송",
-      "published": "2026-12-11T07:32:34+00:00",
-      "category": "수주"
-    },
-    {
-      "title": "[단독] 대치선경 재건축, 설계자 선정 ‘보류’…강남구 ‘소셜믹스’ 보완 요구",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsYW05STZPLTduZTRXdU94cTBoN1FjdVBaNWN3d1NHUDNoM29ReGVidkc4N2Q2cndtcWxYM3NyYVZHMmtGUVM5N2JJa1c4MGFxN2dXRFBSV1c4dThrejdCQVhkX3g5Yk94?oc=5",
-      "source": "디벨로퍼뉴스",
-      "published": "2026-12-11T07:18:37+00:00",
-      "category": "건축·설계"
-    },
-    {
       "title": "‘1위 굳히기’ 나선 현대건설…잠실 장미 띄웠지만 ‘자문료 수사’ 발목",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9veUJ2eUg1OElpbldYUXU1MVJqWlBzSk9JNUttekxxbXVFYUJOVW5qZG9DSURBQTJ2TW16Rmg5OGR4NFZkV1ZiRk5YLWNvNlJ0bnVBR2d2c256ZUtsWC1sYnlGVDBrSmJwY0dZaDNZMTHSAXRBVV95cUxPM3U4WFpmV3lENTZYREhzUUdvZFh0QWJyQXNGUkh5LUs4VGNGNWZGSTZqZGd3REFHM1dfSlEyZG9KTVZGZXJpQXkybFZ2Wk5jV2FLWHU4X2JleWZEdG56d3A2NjJBcDJvVkN4TTk5Ykl2ZHZ3dg?oc=5",
       "source": "포인트데일리",
       "published": "2026-12-11T07:11:38+00:00",
       "category": "금리·PF·정책"
-    },
-    {
-      "title": "[Special] 2026 건설 분야 리그테이블",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mYm5EOHhHNjFxWVNTYXpiYkU5ZlFwaURIZGpxXzlDc2JIdVVaWWZXVmszNHh6eUUwTE1SZzRGaTBiaE0yZTQyNFBVeWRIc2ppZkdXZ2NKN0xCVWxwSEFCTEZ4OWpEV0w4ZjQzbkpwMA?oc=5",
-      "source": "리걸타임즈",
-      "published": "2026-12-11T07:04:58+00:00",
-      "category": "금리·PF·정책"
-    },
-    {
-      "title": "GS건설, 여수 발전소 건설 우협 선정···에너지 플랜트 사업 확대 기회",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3b251NmtaUU1pQlFmQk1aUTRNNEljVlFMUjlzMVBQNi1wVnY1TUdRbHVYZ0R5S3pwanlzdjU1cHJ6ZnJuSHRtdzhKamxObUFUWW01cVdMQW9RX0FiTVZSRWJweHZOLUdNMmhvMnVB?oc=5",
-      "source": "폴리뉴스 Polinews",
-      "published": "2026-12-11T06:41:08+00:00",
-      "category": "금리·PF·정책"
-    },
-    {
-      "title": "지난해 일자리 24만개 늘었지만…20대 13만개·건설업 11만개 '뚝'",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aVVgzT3RoVzh2TmFiMWtCbHRSWWt0eE50UXItSW9zQlkzdUFEaUFuSDhBVkpUMXRYbmZoZ1ZCbkpidlhzeGFTVjNPYkVydXhLazk00gFYQVVfeXFMTXhXcWJyZFp5RnMyQ2Zqc010cVJDLXJyS2YwUDNoV0cxXzJsdFNwc20yN0ZiSFJGc0FYUUxPMl9iVFhPVUlma0swbk5BTGhCS0xTS3RDbDdBQw?oc=5",
-      "source": "SBS Biz",
-      "published": "2026-12-11T06:18:00+00:00",
-      "category": "금리·PF·정책"
-    },
-    {
-      "title": "공무원 1만여 명 세종 온다…부동산 시장 기대감",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9weVIwTTB5cHp1RDA5OWpHNEgwaEJOMTRGTHlMS2FmZXR0UTRQTDEzMGgxb2pDQ1NQUklQZVpFMzdIUUxRRkdaU2tKTG1WN1lycTBoSmY0a0RnLTk4SFFqWUdoanB2TjZXTnEyY2ZSYXozd9IBckFVX3lxTE9weVIwTTB5cHp1RDA5OWpHNEgwaEJOMTRGTHlMS2FmZXR0UTRQTDEzMGgxb2pDQ1NQUklQZVpFMzdIUUxRRkdaU2tKTG1WN1lycTBoSmY0a0RnLTk4SFFqWUdoanB2TjZXTnEyY2ZSYXozdw?oc=5",
-      "source": "충청리뷰",
-      "published": "2026-12-11T06:15:06+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "[분양 스케치] 대방산업개발, 엘리움 더 루체 완판 눈앞",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oTDdSV0hmS3V3QlRCc05MSzZXeWptSmdvZmZOTVR2T3FRM0lGU0ZlbDlNQ1NjRmJNN3RrTjFYTGZGT2tSTDVFTlhZSXlmeTFSMDl0bFRKaEFaTlJ3SHFmR285WjJ2Z1p40gFsQVVfeXFMTmJraFNuZVlBUzBRM2dQUGR0SWp2em54S1Z3U3VKVHlLX3E3X21sbGtRZjZReGJXY1FwNGNJZmFPVWRER0ZfNkpEeTl1VGFzMVZzc3YtQ1Y1eml2MmRkVmp5MHpwUDFWSDJyMGhK?oc=5",
-      "source": "블로터",
-      "published": "2026-12-11T06:07:55+00:00",
-      "category": "금리·PF·정책"
-    },
-    {
-      "title": "[분양브리핑] 대우건설, 이온과 모듈러 데이터센터 업무협약 체결",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ha2FqV0pvRW1TOTcwNXJ1MzFhOF83eGFUaFZlZDRmcWhadkVINzgxYjRyeHZNUl96WnlkWG5ZWHdnaVBONFhwaW1oaTRmdThYSW80NDNtX09mbzFxUFNRTUZmQURkT0dpRVE?oc=5",
-      "source": "서울파이낸스",
-      "published": "2026-12-11T06:07:00+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "[의령군 소식] 공익직불금 지급-경남도 우수주택 선정",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOQlg1Q2JZUVBxcHdRZUFBanp1RUxFQ1F0VkxhUVlQMnVBa2RzUUFOVVBFQk5zdUZQZHVMcndBdXNXOWFpdU1GMWpsOEcxMUZaY0RFU0t5d3M5WWcz0gFTQVVfeXFMUDNYU1FZQ2U4N3Btemh2LUpSVS1oY0Q1eHZ3Q2RRN1JRcV9hbmhlMklFLUEzZ1VDYUxsTVlqYTNpa2RWY29GTk8yTDZzakVqdFQ0T2M?oc=5",
-      "source": "KPI뉴스",
-      "published": "2026-12-11T06:01:31+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "한강 신교 건설을 위한 계획 및 건축적 선택지: 도시 개발 공간 확장의 기회.",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXFod01pdnh4Ym5ab1ZjTklxN3Qtb0VKNmo0aXlQYlZ5c1EwTV9pVFFkb1NUWTdPc2JGb2xRZ1V6NjRISXdfRmdIWF9RN2dzM0VIV0M2X0c2dUtjXzVfenRwM3Mzd3NlRVkxQ3dYekVKQlR2V2ZqSzg5NGdTcUFTMG5vNkh2bDhBaWFNSkxLZ3ZNOUZDd3ZMQWRBTkJHZ3JUcHdDeTRKUFlMbHk1SUxEYVo0VUVfXzBDY3NnVQ?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-11T05:59:09+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "“건설경기 살아난다 누가 그래?”…이자도 못 갚는 건설사 4년 새 3배 육박",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lekdHRUhsUDRLZUI2VWJqOHhGT05RNXJwM0NrcnY4TnEwdWV1UjMwQ080ZlVPZ3A1WTYtYVh2b013NGRqcFFPc3pRUTA4SlFoU2FoM3lMVV8?oc=5",
-      "source": "매일경제",
-      "published": "2026-12-11T05:43:40+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "대우건설, 전력·냉각 전문기업 이온과 모듈러 AI 데이터센터 진출…PC·스키드 공법으로 공기 단축",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mYldsWVN6ZUc5cUhxcGVCQ295LWMzT3VBV1oteHZBU1BUMmFyN0ZnOWRheXpaM3Zpa3JkWkN4U2ZqUXJCSUkxbEFkeFl0bWNDLVRzc1NJZEQ0RUIwdzJLSTdRZDUxdGg3bktOZU1WdHJwUdIBckFVX3lxTE1mYldsWVN6ZUc5cUhxcGVCQ295LWMzT3VBV1oteHZBU1BUMmFyN0ZnOWRheXpaM3Zpa3JkWkN4U2ZqUXJCSUkxbEFkeFl0bWNDLVRzc1NJZEQ0RUIwdzJLSTdRZDUxdGg3bktOZU1WdHJwUQ?oc=5",
-      "source": "메가경제",
-      "published": "2026-12-11T05:36:46+00:00",
-      "category": "금리·PF·정책"
-    },
-    {
-      "title": "부산 부동산 불황 장기화…롯데건설 영남지사 폐쇄, 지역 건설시장 위축 우려",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNZDlzUnBlMWl6Y1h5VF9TSUE5cmdiYk5xWVI3YXdteWo3TnhnajVHdjd6OENkVVZKVE1BUGJoSVAxU0kzeHNwUFhzRU5WaGxxT0Zr?oc=5",
-      "source": "패트론타임스",
-      "published": "2026-12-11T03:14:36+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "건설수주 75% 늘었지만···건설업 고용 30개월째 감소",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOQWpEZXBqSF9sYnJYa3prRFRkeTRvX2VETWhMSTFmT0ZLS091WFk2T2hWd1BETTctYkcwUkJ3UkNUd1BfSl9oaURNQzhKUmViSDl6bzFXZ2NjV0xTU3U2NUpCZDNaLTFp0gFsQVVfeXFMUDJTYkc0WENvR0hOUzVNSzdvWU5fUTJicFdWdVFoWjlnME10b1VsNHlxMnNsanR2YWNodHV6OTBodUtodEJWamd1OUhXdWwxM3hGd2lvbjZ5NU16WkE3cUU4OTRialBYUkpObzB2?oc=5",
-      "source": "대한전문건설신문",
-      "published": "2026-12-11T02:39:26+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "건설수주 75% 늘었지만…고용 30개월째 줄고 체감경기도 하락",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EM0MwOUZNUkh3VS1CTm82SnZMTG04ZGdrUmF1dTR4ZW1qS1FnVWo5S09ZZUZQSlpWY2piWGtNSnJTaVpVdld2V1phVGZTdWI1MkdWRXVyYWtfMGYw?oc=5",
-      "source": "뉴스핌",
-      "published": "2026-12-11T01:44:00+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "대전시, 지역 건설경기 회복 시동",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvdjRoaUthRFZ1Z3Bmd3RXREFTRHRQdVBiN2JrS1ROMWZ3bHlEQnJoeVJia1BNdG5BVGF1ZUo3dW9wVzZ4cXc2ZmJnSkVMMEtFRlRYSmtXaUVoTU1Saks3TVVvcG92N1BNQkMyc3hkUVE?oc=5",
-      "source": "신아일보",
-      "published": "2026-12-10T23:34:14+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "금리·공사비·공급난 ‘3중고’···2027년 건설부동산 ‘회복의 갈림길’",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wd25NVVh0dVpCaDBuLW5RZlUxd2JRV3ZvWG1EU25HTllJeldzYllQUFRXRkxRRWJ5TFBhaHJZVDJpNzNjR2M4cU5kQ05OQVg1N1p6bkNIY2hHQjdLUGtRMjBBRWNGem1HQ3JGUEZwbXDSAXRBVV95cUxONGh0MXJ5SmM2ak4xNzFIQy1Kcy16WGtuSmhfZG1hY0JSTlV6b195VTdpVW03TWVFU0pOaG9PY1A5N0pPUGEtd2tNdER5aTFsLWl4TEdOYzFTSUJlVENKMWFVM0JpUXpNZjdGQzJudnY5X2VWZg?oc=5",
-      "source": "이뉴스투데이",
-      "published": "2026-12-10T23:00:01+00:00",
-      "category": "건설경기"
     }
   ]
 }
