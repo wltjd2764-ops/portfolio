@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:03:08.334064+00:00",
+  "updated": "2026-12-27T01:12:25.215564+00:00",
   "categories": [
     "건설경기",
     "수주",
@@ -9,6 +9,216 @@
   ],
   "items": [
     {
+      "title": "경산시, 1560억원 규모 건설사업 조기발주 추진",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rcGRXX2xpeTR1S2dkTlYtdHFiU0VJc01QN2U1aGRJLWg3cTAwRmRmbDN6N0x0VHJyYlZCU2RudHgzcHEyR0ZLanR5YjNSeXVwdGs0WURYUWpKOERpaXRvRHJYOHVYYldWY2c?oc=5",
+      "source": "경북도민일보",
+      "published": "2026-12-27T00:10:32+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "[초점] 빚투 26조 다시 넘었다…매수세는 로봇·건설로",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FS2JLbXExT2d6blpMcFYtb0xtZERJbWtSVVNDUmhyZ1F1UTRYTWlrTkltc010MFp5V1ZlR2dHekJNSWkxdzNnZTNYeGVjZENwLUdES0w2S0Q2UFdjcmQ1ZlpvWTZmcjlv?oc=5",
+      "source": "자본시장뉴스",
+      "published": "2026-12-27T00:10:00+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "반도체가 끌어올린 건설수주 77조…온기는 대형사에 쏠렸다",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWc0s0X3JmNjVWY0t0eUFyc3o3dFV1M2Uxb0J1TjNBS3Z6MFZUSkdWZzJsYjFEX0tpUDk3MUtlUTk2aS1sUzlpUnliam1YYXYzMS1ncFBsT3Z0anM?oc=5",
+      "source": "에너지경제신문",
+      "published": "2026-12-27T00:09:33+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "주택 수리·리모델링 수요에 힘입어 2035년까지 성장하는 아연도금 목재용 나사 시장 - 뉴스 및 통계",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcFVPMDF6dmpla2ttMnRfekl4MXRQc2JqZjFSUjdVMFR3LUp4aHdqNTQxdmRIdzhXcXVmbzA1SVpTVmJ4dzhXbmJhUEdiY3BFMVBRRjJrbUM4eExJRlQ4UmNDdUdqU2pTa1NoLWZDYjBIdlEtUkdNYTZWWDBIMmJLNWxjYlVOZWFZZTJHS2pITVB1WlVGQWs3TTlsTkppT056U1J5UzN0eXdTb0FUN2FBcVNzU0pxRTFCREhYeFpMZGNocUtvdC1JUkVCVQ?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-27T00:06:20+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "K수출주 잘나가네…방산·원전에 자동차까지 ‘들썩’",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ENDR6b2NJNzlwVVhEVzhNdi05eV9EM21RWFVSV19XMC1fTDh6WWZaVWlNaG9kekRlQURJekc2SHNpVlp2M2tFT01QNHpCM0U1a1I5RHJVVUJmUnhHLUxZcU9fUGwza1B3WjU4S0pBMWtoSlU?oc=5",
+      "source": "마켓인",
+      "published": "2026-12-27T00:03:34+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "K수출주 잘나가네…방산·원전에 자동차까지 ‘들썩’[펀드와치]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOenh4UHFLaXI1S05UMlp6TWp1R3RndEpmWkRYMFhJQ3owNGlIS3NmR1ZwY2RiNEFSMzk3d0hiY2N6eUhPOEdUYzBCbmVYX0ktbldnOWM3bGhxck5Pb2xOU3ZPTkNPMF9UTWhQamg1T3FablBjUUFWUVdSOURuaXlteg?oc=5",
+      "source": "이데일리",
+      "published": "2026-12-27T00:03:34+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "[PF 인사이드] IPARK현산 파주 운정 분양 90%…후속단지 채비",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mZk40WEQ3QlBaWERZT3JjbnFDbDRuYW9QaFNDaDI4eUNYckQ4MTUzX0U5Q2xDMXppT2ZUSkEzZDRvaV93VDRfYWlTTUxWLTZJZFFkTEVKS0ZqSDNxSzBLQ0N4YTluZ3V00gFsQVVfeXFMTS1xTWxfbzFmdG4yaTNFNFFjMVUxODQ1UTVqdmxZM0ZFQnpSSThKQW9FSEVjT1JvRDJyYXg1eGMyTFp3bEJmNDlTRDlka2RCWW9qQzhzSmtQalQ0YlppNFlNSTdkS29nOHhCZXU2?oc=5",
+      "source": "블로터",
+      "published": "2026-12-27T00:00:00+00:00",
+      "category": "금리·PF·정책"
+    },
+    {
+      "title": "[2026년 공공 수주 결산] 남광토건, 수위 차지… 1兆 이상 5곳",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MbUg4Z2ZoLV9zT3RETUI1RWdkNHViWGV0X1ZuYWFHalA3UFdSX1NPWlNSanJ4cHdINHBYNGJ3amFEXzFZb2xUcG00QzI0N085YjdQZVFpc1lFOUJHbnlz?oc=5",
+      "source": "MTN 머니투데이방송",
+      "published": "2026-12-26T22:00:30+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "‘제일 두려운 건 미분양, 믿을 건 재건축’…건설 CEO 41%가 꼽은 돌파구 [부동산360]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FQ0h6WWRaT2c5NjFCbERNazVKTkF5LXFkR2pkVWVGRWg5RVN3d2NZUHVBN2U4N1hFYjhfOFJUcDl5Nk9KS0gtcFhyOWZ4S3E1MktRWjB3?oc=5",
+      "source": "헤럴드경제",
+      "published": "2026-12-26T22:00:00+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "수주 훈풍에 방산·원전 ETF '훨훨'…로보틱스도 강세",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yVVloa1RlNmhuOS1qM1Q3SmhqSEFMVHJQNHFUcVFib01fTklLNm4zM0hodnp0NnM4dG5sM2pfY2YxUHk3R2lDakhmNmVvUmQ5WVlITjBtT1dRbzFlYzE0?oc=5",
+      "source": "MTN 머니투데이방송",
+      "published": "2026-12-26T21:00:30+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "국내 건설사, 연말 해외수주 잭팟…7년 연속 300억달러 돌파 청신호",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nN2dVV3BQaUJDUmc2MnVNbFJnOGNtUV93bm1CUDJmMUNpMnVVM1BDMVpDb0ZDdU1YaExkMHpHRTZUMlpqcEFGT1hkSktlUTJXTUE?oc=5",
+      "source": "노컷뉴스",
+      "published": "2026-12-26T21:00:00+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "재건축 수주 역대 최대…커지는 지역별 공급 격차",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrMU5lRW5KelRUdlRiU3RKVVVEMV8yQVd3V0ZmSjF4aHZnUzQ0dlhqam9JaFhyVHNoUWJ4bTJhMlpyMWR0Snlubm5LSGNRdkRVMWVYVFZ1NjFialRlWFVOcW55NmdjVGFQN3E1V0NtRXRhTFZf?oc=5",
+      "source": "파이낸셜포스트",
+      "published": "2026-12-26T21:00:00+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "美 싱크탱크 \"한미 원자력 협력, 산업 넘어 전략적 동맹으로 발전해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYSXhIbndjZGwwUzRISnl1MTFRdDAwTVVfaDRyb3ZMMUdTWUhVOEVfMDFTajF2Ni1ESVA3TUNkSkNZbUVEa0F5WXRRX2R3MmdrRUJWMEpoWkgySnNCeUNSWDdYMjhWYnpH0gFuQVVfeXFMTzVWQWFWR0VTbnc5dE1fN1RxemIxbTNPSFg5eC1uanl4eWNQN2JDS0RSM01GQjNZNWNyMjNLT0E4REZiR2FONG11cF9Rbms5cWx3bUUyeWVMWGZXXzQ4RmlSdTVEaXBPMWhqZ1Q1T3c?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-26T21:00:00+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "정전 경고 커진 미국 전력망, 아마존과 비스트라가 소형 원전 짓는다",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNk9nd0J4RDZELVRMMWtnUUJYMThjU01xUF8wU0c2c1V3ZXF6WXJKT1pIeXBrcW5hSDUyTXViZ1F4RmltQmhlNkpjUzZ3OFdVTldlQ3JuQk1WdkRaS2VMNW1rUVJpUEt4Y1d4RGJKQWdhaUl4QXIxb0w5b25xOUtGOTd3?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-26T17:40:00+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "코스피 9300 다시 갈까…내년 1분기엔 조선·방산·원전 뜬다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5Y1BuMUN3dEMxTzJvZ2Z2T29KakE5Wm9NNlUyRG1jVEtIRzdjWXVMMkxNQlU5bTI0UkhodWx1Ukk3aTd0MWZkQ0lSaU1QcHJmeVBCX0l0Zk4xWVRLZXQtTNIBeEFVX3lxTE9yVzh5UF9YUFBkcFF0NjJ0RGc1NmhIaWFKOGt1dVhXODhQeVdVLW05TXBkVlkxajVRTjJQQ0Ffb2FUanBlOVZKemZtT2d4ZnNDenBQLXJlMnVVeDZVNjJhUVZJWUM0d2RZVUFkZk90VHYyTjhPS3NmSA?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-26T15:05:00+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qNEVPSXpsZUcwZHRxN3VMbHZxQjBRZU10NlAwcHhiYUpHZ2lEa05EQVpTQXR4QnJrUHNsT2s4bXdsRWZKbHJTZjRPOU9UTWsyb1JQUnJiVWxCVklVenJJWXY2Yw?oc=5",
+      "source": "더구루",
+      "published": "2026-12-26T15:00:08+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "4년 만의 가정용 전기요금 인상 검토… 탈원전·LNG 의존·재생에너지 확대의 청구서는 결국 국민 몫인가",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3RHJSSWVwYzZRVXVCN0ZMRWNEWHllaU56bWhCbDczNEdyMDJLRnFfbk5KNWNCM3lpT0xKVWtXLUVxamxjMWlxcWoxMVZKVGdaYVhmUy1hTkxncWFJQVhCdEoyMHVRQTRSTjJr?oc=5",
+      "source": "독립신문",
+      "published": "2026-12-26T14:07:46+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "[기자수첩] 현대건설의 불완전한 동맹 : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFRDZEhtSV9oUkFITDJGamZnRzQ0ekRONkUxamtMN3ZlYkpHaWJYVlM0OFEwUVdyY2Y1RmtLS002NFFyUm9qeHVUMDJJTFY4ZWF5ZFJFdGtaQU1iOGhWb3RvbHR4V1paU1YtZF9LX2JrdmJoUnhiaFlrN1gyR3d2d04zWmN3QWxfOG5iX3NMWQ?oc=5",
+      "source": "Naver Blog",
+      "published": "2026-12-26T13:32:58+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "호치민시 건축대학교: 연구와 혁신을 지속 가능한 도시 개발과 연결합니다.",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGZFT0loNDNxVThfd3o3ZmxmNWU4c0lRSzdEYzAyTGEtQW5BUUhfdDJCMjNITDlvcXVrZ0J0T0pFakZLRi1zeFlzUFZGdi1ieUhwVFRhMm5uZXJYeXhnRzZYV0ZIajdlUm9MR2JjY3liVlJpNnk4aGVUQmJ3OGVhVlRfbEtiemxlck56TllHVTdQTjNlRTZVM2NhME9jenVEZE5aZmpLaHJFai1VWklqSXJhYjFCWDctaEJvdEhzTndLQzc2Z3NiNGl3?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-26T13:15:33+00:00",
+      "category": "건축·설계"
+    },
+    {
+      "title": "교통 및 건설은 미래를 개척하는 데 선도적인 역할을 하는 선구적인 분야입니다.",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGxMU1YzWGF5eGE2a3NMcXI4YWlVUXVzS0RMTjhwVTFpMXhJVE8ydzZ1X29xVWhCeDR4SVUyNmRDOHJ6azRqZldhektydUwxWGZ2bXdFZnpDWEhXbWhkeVdSOE03WUpyOVhtUGNpSmZ2cTdFSjlHdnppWnVvSnFha01vQ0JkaFFhZll1aExUVFcwSXUyS2h3MTF2Si1yN3BUVS1GMjN4QWM?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-26T12:48:35+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "인천글로벌시티, ‘2026 IFEZ 경관어워드’ 주거건축물 부문 대상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mb09pTFJ4VEdKTjFDbGlmUnhoZVAxMTdqNnJCTXpVdFpnVWlwUEFfTFB0WF90ZzQ2cWFRV3kxUUVpWG5zNkhQTkNSRXA5R2FyTWFPRFRoZ0pjZTdVYlp3MTdHM1FmRVBlUkE?oc=5",
+      "source": "동양뉴스",
+      "published": "2026-12-26T06:24:00+00:00",
+      "category": "건축·설계"
+    },
+    {
+      "title": "\"월 800만원 벌다가 200만원으로 뚝\"...사장님도 '월급' 받으세요[머니설계사무소]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UZTgzY010WktCR2dZUnhjUUxUcGdkclJ6Z29pZXRRNFVQLVhSODZpRHJRUnVVX1dKLUZKbnhScTlKRFp6Q0NIMS16U3haWXRxN3R3Y3F3MHhwQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": "2026-12-26T06:00:00+00:00",
+      "category": "건축·설계"
+    },
+    {
+      "title": "건설 부문은 국내총생산(GDP) 성장률에 2%포인트 이상 기여했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNREVMcjBuZ0U1OTRxbl9Gc19wcS1haU1OV1U4NUVYT2sxMFZxa0JIcUJBR1dSZHZXTjNEUDU1VnpuWHpSVWFqTlMxbXhmTEZZTWtWS1J6QkUzOHlzWjhKVktodWJWNmFlNTBXekdXbmhDd2wyRXBiY1VsMGgtNFFxZGw3QXBxVExnRUlRMWFBeU1lSm45?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-26T05:18:45+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "집 대신 '이것'에 돈 쏟아붓더니…부동산 불황에도 웃는 美",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0VGxZT1RiRF9WWnB6VHJ2Qkt5Yl8yam5HOURNQ2hJUGU2ZnJSa2ZXVm9QVlI0Vng1a0xJdzE5cVB0U20tUDhpZk51NmY0T296RENCaU14bFo0UQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-26T05:00:02+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "[건설부동산 직썰] 주택 부진에 토목으로 눈 돌린 중견사…공공 SOC ‘수주전’ 가열",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIS201NzA3Nk9Rb0hBMjFVZVdjbHJ6YU9id1d3ZkhGTHl4VzU4ZXk4U0pYdTkxeDBWTk9jeElIMTE1TjdCdWRrUW1haGx1VHEydi1yTV9uaW5WUmJRazdpN1dwTXZmeXN30gFsQVVfeXFMUEdrNmZTaGhkaS1FT01lZFNLam03bFRSSTF6UnVRTEpLLVZpMmJoRzFHcmNRQlExVWRRaUZlVFotRmNJU0F3OFg2UVpUcWItZFpIRnljSWl3Q3EySW05WUJ1dE0weHVXdTB2LTZE?oc=5",
+      "source": "직썰",
+      "published": "2026-12-26T05:00:00+00:00",
+      "category": "수주"
+    },
+    {
+      "title": "SMR, 원자로는 작아졌지만 문제도 작아졌을까… AI 데이터센터와 지산지소형 확정전력 공급의 새로운 대안",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jd3BnaGxRZlBaVTctY0RDVElZNS1HTVZDVGRSdzhzT2tyYzVIcTRMblFkX2JvUDBaRUZmM3RVYmFhNHFCa0hDZUJQeVpsaWlpRm14dzNoTUJYMzZldXZyYVBESk1LWmhubUNF?oc=5",
+      "source": "독립신문",
+      "published": "2026-12-26T04:57:29+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "3분기 건설공사 계약액 77.1조 원…민간 반도체·주택이 이끌어 28.4% 증가",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nWHhYeE16TmkyenFzRFJkd0VDdUNQTlNXSm5NMTQ2WmMtVDQzajhhQ3g0Yk1CQ2x2MkRGNjRNb0RlVTVMRE1HRTBn?oc=5",
+      "source": "뉴스N연합",
+      "published": "2026-12-26T04:08:33+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "한수원, 성주 소성리 주민태양광발전소 착공",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vdWJ6cGZJWEhha1lET01BYm9lZG02dzMwZmc0WHJEWktMeTFoU20wZy1LV3JZSlB3ZzQyT3NqNkh5WHJjVHNRdWpXa3Y0SkR5LWRzRXNGbEM?oc=5",
+      "source": "경북신문",
+      "published": "2026-12-26T03:40:04+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "[주말기획]호남반도체 특수라는데 광주 유망 부동산 투자지역은",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VbzRKcjNMZng4V1k0Yjk0LVBoQ1Y2UjZnQkFob21KVkJRcExNNVhpZkZDVlg2aEFBNWF4WlhObzNneEhvdUFYYzBJUGxzWXpNNUF1b2dlTTIyNFp3bUtIdzlfZDcxWmhtQW55Q0Fn?oc=5",
+      "source": "https://www.theleader.co.kr/",
+      "published": "2026-12-26T02:51:31+00:00",
+      "category": "건설경기"
+    },
+    {
+      "title": "건설업계, 불황에도 연말 나눔 이어가…소아암 환아 지원부터 연탄 배달까지",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13WnZib2dUTnFCVFRZbEx1N1U5OGZTWG8zdHNLajgyRG0tNWQwYmo1TGlRLS1iaEpWT1dYWUNSckdoQTBDTHplWDUzLWNkT2ctVWplLUlzU1lKaFk5LWczQ25WbVBCc0FJS1dxd0Iza9IBb0FVX3lxTE13WnZib2dUTnFCVFRZbEx1N1U5OGZTWG8zdHNLajgyRG0tNWQwYmo1TGlRLS1iaEpWT1dYWUNSckdoQTBDTHplWDUzLWNkT2ctVWplLUlzU1lKaFk5LWczQ25WbVBCc0FJS1dxd0Izaw?oc=5",
+      "source": "한국아이닷컴",
+      "published": "2026-12-26T02:22:19+00:00",
+      "category": "건설경기"
+    },
+    {
       "title": "10대 건설사 정비사업 수주 69조원 ‘역대 최대’…서울 쏠림은 심해져",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VSzdSX21uVlhUUmJGb3hxcWE1MnRMTTlvNWdtWmVGY2RuVmlwNU00clNDeUF1ODYxal9SUlpfZHAxMGg4c1c2ekg1UVRXME9XWE9CZ2x2b0xCZkY5NlVZX3JmX0RkdWFTbWZYQ0s4eXpYZw?oc=5",
       "source": "고령자주택신문",
@@ -16,24 +226,24 @@
       "category": "수주"
     },
     {
-      "title": "[돋보기] GS건설 정비사업 11조 돌파…이주비가 부담",
+      "title": "EU 집행위, 체코 두코바니 원전 2기 국가보조금 최종 승인… 한수원 수주 정당성 재입증",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GNTlQZG1QbjNVZFR0ZkViZWRNTDRNaXdtUTBsY0szdHptR1ZSQVVnOTBNMDVzVlV2MHRCa0R3M19UWUFK?oc=5",
+      "source": "다경뉴스",
+      "published": "2026-12-26T01:28:00+00:00",
+      "category": "원전·특수건축"
+    },
+    {
+      "title": "[돋보기] GS건설 정비사업 수주 11조…이주비가 부담",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84OEU0RF9lNlBJMmNaZUhtRl9yZnJnRUtPMlRhUG9ta0Q0dUVlYTBXcFQ4a252OThxeEZoQjFNUlprMG1FY3czYXBWTDMxOUV1X0NLQjVVQm85amhPLVNkZk5UODZCMXZ5?oc=5",
       "source": "자본시장뉴스",
       "published": "2026-12-26T01:00:00+00:00",
       "category": "수주"
     },
     {
-      "title": "건설업계, 불황에도 연말 나눔 이어가…소아암 환아 지원부터 연탄 배달까지",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96YTJnR3Frc2xOZFhPdXRYM2NpcGh4VF9MUlpnNExOOGRSRzN3NVJpNGY1Y25Wbmo5VHhaRjNRZGY1OHVsb3BnU3F0X1h4dEVPNFAxQkJTdVZQbVh1TTZpcVJWT2NFdGNPdTN3Q0h2OUnSAXRBVV95cUxQN1lmSXprcnY5bDI4ZjlpUVNmQ3lmcDJydG0yWFJzNTQ2bjRMSFlKZ3h0Y3diYmg3Z01ZVkMzdloySThCTzA2NncyYi12TUNCc1dRV2tSbEttVzdLbDJjMVEyQzZZcm5uVHV3Nl9pVkxiYzJZVA?oc=5",
-      "source": "스포츠한국",
-      "published": "2026-12-26T00:50:00+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "[기획] 석탄발전의 빈자리, 핵융합보다 SMR이 먼저다",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MeFhodVZrdkxUelNkeVQ0UkZKMWhFWENJZGtyY19vbHV0RGVST1MzcmlBcld5UFFWdklBcWhCZlFEWTNlclVGMFMxTDU2Vi1mTUhmNkRrWTdHUWF4bGZBSGhqdEg?oc=5",
+      "title": "베트남 50조 원전시장, 이제 정부가 나설 때다",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kVmJkVTBvMElaWjBxdFFkeGlsMTczbDFtSl9ibzM4b3JyaHRLU0ROczBad2dfNkFtTktEdEk5SDF6QjBmUGxYU0ZCWDdrRXZWbGh1UktheDAxc3dudnNvcFA3Sk4?oc=5",
       "source": "에너지안전신문",
-      "published": "2026-12-26T00:31:46+00:00",
+      "published": "2026-12-26T00:29:28+00:00",
       "category": "원전·특수건축"
     },
     {
@@ -53,23 +263,16 @@
     {
       "title": "부동산 PF 구조조정에도 증권사 부실 부담 지속…한은, 차환 위험 경고",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Gc3dzWFFTWTNicGRiZDRLdkhvQkM4aV93THZTQlIwY05nR1c5LTM0ZUsxUG4ycjh6ZnRzUVZqTWNLTklJd2FkZ1BVWlVlNlJzWDZSOTZCeE9VT0tvUnZONlVud2JYTjBkbzY3WXdNSWtwbFF6eUtua0Z4NF9IQQ?oc=5",
-      "source": "m.thepowernews.co.kr",
+      "source": "더파워",
       "published": "2026-12-26T00:00:00+00:00",
       "category": "금리·PF·정책"
     },
     {
-      "title": "원전 핵연료는 어디로 들어갈까…227톤 구조물의 비밀",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41cGRHTFNnUHVhdVVJSmtNRE1HNllXcmJ6ek80eGJxQmE1Y3E5dFNlZ0gzMEE3UTFBUXZ3SFpnc0hDb1lsMnRLMDdHVUhjOTh0WnhhczRmY1FVRld3UExvUTdOc2Y?oc=5",
-      "source": "에너지안전신문",
-      "published": "2026-12-25T23:47:53+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "비주력 덜고 본업으로…효성 진흥기업 매각, 변화하는 건설 M&A",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sZUFETFdwam41ZDN6WjA3VE1scmxYSzhtOHBsRWFnd1BwX2dkVlZkWTIzTlNkY0FnRlNRbjVmX0dOdFYwQ0dBTk8yN3AzM19oY0xJTExKVjBXcldYVExNVm9HaTJTY0laWDY0NEUyRDRkOVla?oc=5",
-      "source": "파이낸셜포스트",
-      "published": "2026-12-25T22:00:00+00:00",
-      "category": "건설경기"
+      "title": "[건설사 체력점검 – 태영건설④] 상환유예 이후, 자력 조달의 조건",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QQ1lSYnN3QkVfZUhfQzBmM0owb1RVZ01SUGVQLUxQTUhqSTNXRTBncUdSS2E1SUFhblh3NzJuZDJINjFSU2xwQ2RtdXJvSWVrRFFaY2dWOWw?oc=5",
+      "source": "뷰어스",
+      "published": "2026-12-25T23:00:39+00:00",
+      "category": "수주"
     },
     {
       "title": "[2026 키워드-원전] 본계약 문턱 못 넘은 '르네상스', LNG·복합화력이 수주 보완",
@@ -79,25 +282,18 @@
       "category": "수주"
     },
     {
+      "title": "비주력 덜고 본업으로…효성 진흥기업 매각, 변화하는 건설 M&A",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sZUFETFdwam41ZDN6WjA3VE1scmxYSzhtOHBsRWFnd1BwX2dkVlZkWTIzTlNkY0FnRlNRbjVmX0dOdFYwQ0dBTk8yN3AzM19oY0xJTExKVjBXcldYVExNVm9HaTJTY0laWDY0NEUyRDRkOVla?oc=5",
+      "source": "파이낸셜포스트",
+      "published": "2026-12-25T22:00:00+00:00",
+      "category": "금리·PF·정책"
+    },
+    {
       "title": "건설업계 CEO 10명 중 7명 “내년 부동산 시장 침체”…그래도 서울 집값은 상승 무게 [부동산360]",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83SFNnUEpJeHdqdjdvc2RQdlFXdDNnOWZLTm5pNHZIWnpqOWpLMVo1eXlpUDFpUmxaWmtPS3NEUWt3TkRZdUg0NEtMSnQxN0VKZjRYZk9R?oc=5",
       "source": "헤럴드경제",
       "published": "2026-12-25T22:00:00+00:00",
       "category": "금리·PF·정책"
-    },
-    {
-      "title": "헝가리 팍스Ⅱ 원전, 기초공사 끝내고도 중단 기로",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iVzV0X1E4ZVAwdkNrWGNvNlREdkFxUzBXVDhBYVY5TUdSLTFKUnowMjJaem41ZjV3bXIydmJwbnNOVW5QQmRrQnBWbmpxbWhaMjByVTgydlM3UXBYamd0R0ZNV2w?oc=5",
-      "source": "에너지안전신문",
-      "published": "2026-12-25T20:56:26+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "EU 인프라 훈풍 탄 국산 건설중장비, 2년 연속 수출 증가",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KUzRDU0pNSlVEUHNXQ0NMTVM1S0VRUHpGMy1keFROTzFlNTN0TlBzbXdIYXBUcXo1NHEyZU1abDNxNEhpTk9IQmliek40TmhFeEtQUFlnRFdaa2VZVEsxd1lBYw?oc=5",
-      "source": "더구루",
-      "published": "2026-12-25T15:00:32+00:00",
-      "category": "건설경기"
     },
     {
       "title": "['26 격랑] 정비사업 역대급 수주 잔치에도 건설사별 온도차 '뚜렷'",
@@ -107,11 +303,11 @@
       "category": "수주"
     },
     {
-      "title": "경산시 내년 건설사업 1560억원 규모 조기 발주 추진",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qWTdUekJCZVp4TjlhVmcxb1dRYXJRNzhzYWxyTl9JU3o3cXpJMG1uTUR6dDV2VHo5Q0NYSVBzV3cxUkR2YWhTREVlMWtrdWNRV0FwdkJ3c1M?oc=5",
-      "source": "경북신문",
-      "published": "2026-12-25T12:28:17+00:00",
-      "category": "건설경기"
+      "title": "남원 한옥 숙박시설 명지각 1956, 한국건축문화대상 한옥부문 대상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE85dFc0RG5NVFlHQ3dFZV9SeGo5WW1mVGoteVV2M2NSMHhsTGJGZXN3Z0VwMFljN3dxY3Fhb1BkRzdDWmQ4?oc=5",
+      "source": "이트레블뉴스",
+      "published": "2026-12-25T11:31:00+00:00",
+      "category": "건축·설계"
     },
     {
       "title": "GS건설, 서초진흥아파트 재건축 수주",
@@ -121,53 +317,25 @@
       "category": "수주"
     },
     {
-      "title": "3분기 건설공사 계약액 77.1조 원 '28.4% 급증'…상위 50대 건설사 62% 독주 속 중견사 일제히 역성장",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxT21Fc0dvd25PWVA0N2VlNXdZb0RCMjlENzk1aUJsejlpcUlXX3hWTnFXeW9lLTJjdGZ5MTdpazkzY3h2VkhBS0NYX2NiRk9FS2lZTjhVNDJ2aWQtYlBuNGc2d0QyMFJfQlFSV2VYNkwwZw?oc=5",
-      "source": "https://www.newscenterkorea.com/",
-      "published": "2026-12-25T10:29:00+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "[시장추적] 12월 GS건설의 폭풍 재건축·재개발 수주...반등 승부수인가, 독인가?",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oS0ROa1FKQ1E0R3FMV28zdUI4X0tUUnpyWWNBMndubi0tZGM5UXdSQW5iREVyak9uUDBMbFk5MWlFNnFTVWRMVEpLcmtWUmQ3VzYzai01RTJ6MXBwUkpndFgteVF0NlRTS1Qw?oc=5",
-      "source": "https://www.moneystorm.kr/",
-      "published": "2026-12-25T08:57:40+00:00",
-      "category": "수주"
-    },
-    {
-      "title": "김천시, 건설사업 조기 발주로 지역경기 활성화 나선다",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpZWJNVDVDUGxKT3J0OUxCZHplTks3WkdFRG5IUTl6U0dUNHQxOVhMZmg3RzctZ3ZRQkJtd2pyMEI3OGNOOXZIVVVKaDVWMkxtelc2cXEtOHNRWWpyN2JidUU2NlUtbXptZFE?oc=5",
-      "source": "www.hidomin.com",
-      "published": "2026-12-25T07:58:29+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "행복도시 평생교육원, 2026 녹색건축대전 국토부장관상 수상",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5YSm5jaG43UG1vUzNyeFJXR0hKcXJ6bEJCaGFpelROaHR5U1ktcmNwRmZUXzMxcjk5a1J0VWszY0wyd1U?oc=5",
-      "source": "환경신문",
-      "published": "2026-12-25T05:44:35+00:00",
+      "title": "춘천시, 무허가 증축주택 양성화 돕는다…건축사 무료 상담창구 운영",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OYnE1ZW1zX3NOeTYxQnJsTkk4MWlNNExIRzN6bjlvZkdRb010Z3M4ZTh6Ykh1dUJVR0l3S3IxZnpKX0J4el9TRElhc2JDckJXQlFfYThPSjZTWTNEWUhNbDlzYzdBZWZ3?oc=5",
+      "source": "강원신문",
+      "published": "2026-12-25T04:22:38+00:00",
       "category": "건축·설계"
     },
     {
-      "title": "'현재 스코어 80조' 역대급 일감 쓸어담은 건설사…내년 100조 시장 노린다",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Nc1pIdV8yZUNVQ0trQ2JLa05kRzB3UklFdTFWV0pmVmFDSzFGYWJRZ0pObTdJMWdIVXQtWVlZdmlsVzBMcHFGdzhBMTFBSU1YQ2FFT19INENBZDZxSmZwdkprTHpSc3AtemfSAW9BVV95cUxQeDdhUWppZWFtbTdzQnpwWE9ZNDJyeHBsOW1kdHBpOG9nSXFPS1RfSExER0tad0ZGQmh0YUNoTkw2Z3RFcE5PekdfXzR2Q0x0YWhhRUFWdnVvU3UtRjJ3NEMwMWg4LUZCNTBDV3IwbG8?oc=5",
-      "source": "머니투데이",
-      "published": "2026-12-25T05:38:45+00:00",
-      "category": "수주"
-    },
-    {
-      "title": "′일대일로′′에 열 올리는 中 건설업계, K-건설 해외수주의 최대 걸림돌",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTcHNIandDS3NNX1REQ09XTElFdkZhUXdFU2dyY1VNNGNxNk10R0NmU0dNbTlhOGpVLW1lbk5SZ3JIcjlNR1JuellUaE1KSU9fRzZTdi1LVXdFc2NRYTQtM9IBb0FVX3lxTE5xZmMtU3NqZmVXQUpKQTFmTGFOdVhOQjhERko1eXRpejJIcTJRSE5VNC04aHcxaGFBWFpiU3NKalBWUTM0RFFQYy00S2RoMjdMOWFmcUMwX1A2Y3NvUmJCN2V0WDlybTcwallwMmJFOA?oc=5",
-      "source": "토요경제",
-      "published": "2026-12-25T03:36:01+00:00",
-      "category": "건설경기"
+      "title": "’26년 3분기 건설공사 계약액 공표",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vT1VFaEF4LXg5TjlVNmw0ZVVmNmhLUmRUTnFBdl9YLXJvR3R2Z2hYQmlZbmlLcUVfWUVNeDJvVERBV1dlRmpidU1yNFI0dElORVJueWppVkhXTWlFSEZ5NEVpUFM2Zw?oc=5",
+      "source": "부동산신문",
+      "published": "2026-12-25T02:49:56+00:00",
+      "category": "금리·PF·정책"
     },
     {
       "title": "28.4% 늘어난 3분기 공사 계약, 51위 이하 건설사는 1조 원 감소",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUWmlyUW96ZmhkbEpOd3hnSm8zb3hLMzNCSWpmV1pHYnRSRHlSOFZKQWdkTnI1OVB4Z3lGdEZ6ZGlUTVVVS3hVOGVwNFNzMU12SkY0R05zTUNSc3c0VDFabExOZUN0dERwQmVV0gFvQVVfeXFMT0ktcUFBRjZHVGs2RzY3YWxrbFo1OFIxQzN3RzM2OTZWb2VUdlpZS2JjT1pLMDJHTkdyRG82YVBDUE9iclJNRFZMZVdWeUxNdVNpbW1ENTZnWnBuZ21WcG5UT0ZZQjNJMVRMMlJueFc4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02ajJCODFBWGg4c0pIZXdFRFVLRGpkei1uTkRMWFhmb09nZGIzTlFkcVBWM2c3YXVybWJMWVdWRm5TZ1dFZnl5SGl1QTZDNVZkVzd5LUNBNXlSd3NSUUdpWWowMTZsOFdWYzljNNIBb0FVX3lxTE9JLXFBQUY2R1RrNkc2N2Fsa2xaNThSMUMzd0czNjk2Vm9lVHZaWUtiY09aSzAyR05HckRvNmFQQ1BPYnJSTURWTGVXVnlMTXVTaW1tRDU2Z1pwbmdtVnBuVE9GWUIzSTFUTDJSbnhXOA?oc=5",
       "source": "사례뉴스",
       "published": "2026-12-25T02:38:23+00:00",
-      "category": "건설경기"
+      "category": "금리·PF·정책"
     },
     {
       "title": "[기자수첩] 임대 공급 늘린다며 1주택 전세대출 막은 금융위…6만건 혼선",
@@ -177,25 +345,11 @@
       "category": "금리·PF·정책"
     },
     {
-      "title": "현대건설, '디에이치 반포124' 1801가구 일반분양…동부건설, 광주 반도체 시설 수주",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qbkltS0hzWGNOb1pwRE9FOXVia0sya2hfcWdoU3VwcHJvUWltU3hlTkRQTXpvUTJzRmlFTFdBSHpuTnEyMnVKMzRuTjVfLWtaOFBLclZ0Zmw5YmJsM1lkLWhraUxSTzlm?oc=5",
-      "source": "데일리팝",
-      "published": "2026-12-25T01:08:00+00:00",
-      "category": "수주"
-    },
-    {
       "title": "안재민 상주시장·임이자 국회의원, 철도 현안 해결 위해 ‘원팀’ 총력…국토부 고위급 면담",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95bFJ6RmJsUDNSeUNaUkNQRlJmcG9XYmxPUjZtZ2E4U3NPX0NTY0h5eVQ1enRnNGxWSXpVS0ZFaUlueVN0NVEzcHJUUzZOZktDSkhtZEZObm04TWw2cTZHNE9wUFEwdS10RFdv?oc=5",
       "source": "영남투데이",
       "published": "2026-12-25T00:43:33+00:00",
       "category": "금리·PF·정책"
-    },
-    {
-      "title": "서희건설, 남양주 왕숙 A-12BL 공공주택 14공구 수주",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZX2EtLW5qak9vUmZUX1B3b3J2bGpVME9IMzlDaTRuZkI2dThySUdYZFlYTjRQM0w1SmxReVlyUGF0MFRnMnF6ZmF2eU9CNVlRZDhkNFZtbzFxZ0FENFFlSFhoMXRQN0YzR28tbkJPRDY2YnfSAXZBVV95cUxNVnVYcFVjRTJDZi1obTdWNDZyUGhuaDNub2JMTDJhcEtiaVFsV1ptOVBDWTdYM1JoUE5JM09kYlFCR3pWajVqcHVkQ3MzTWtPT3NxbTJWR2tBdzdEclJTZy03dTFTSWp5aV9QRXZ4ZzMxMWVabG1n?oc=5",
-      "source": "증권경제신문",
-      "published": "2026-12-25T00:00:00+00:00",
-      "category": "건설경기"
     },
     {
       "title": "동부건설 지분 30% 검단 기둥 19곳 부실…직접 시공 안 했다며 영업정지 멈췄다",
@@ -205,81 +359,32 @@
       "category": "금리·PF·정책"
     },
     {
-      "title": "해외 플랜트 비중 70%대 질주 속…현대건설, 2.1조 파푸아 LNG 수주",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oZzljbXlCTElpeWtsWUVhUFhwXzhvQkUxRjFXRnNzR3JsQTQxS25aSG1Fc0ZMaklzZE5QQXBGc2h3blNZWmphclNncXpROTNPYWY2SXZZSUFXazZZZjBuWWdoc3Y3cjJqd0oteg?oc=5",
-      "source": "센머니",
-      "published": "2026-12-24T22:36:00+00:00",
-      "category": "수주"
-    },
-    {
       "title": "[2026 K-산업 결산 ④ 건설·부동산] 장부엔 흑자, 현장은 청구서…갈라진 PF·AIDC 문턱",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rYkJtUUtDNkFBZjhDWGpEeC1talR2b0NocGY2YzFrcXNBR1BZY2F0Ulk0WGFXOXAtZmQyWGNYWXZNd1dMai1BR0xCOGxEWkhnRktCNTB1cmx1eEV6YjBZSDBoaVVkUDB4VnBFMw?oc=5",
       "source": "뉴시안",
       "published": "2026-12-24T22:07:42+00:00",
-      "category": "건설경기"
-    },
-    {
-      "title": "원전·AI 데이터센터에 힘 싣는다···'탈주택' 속도 내는 건설사들",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBteXh6OVMwTFpVVi1jUURsNlR2cUNGZDlDYVl4emhfeDllai01VVMzMW5leW9NY1JaOTAyZXJYdC14ekVfdGZWLWlOLUZqZGlKTTFqczh1cnVrLTV3TF9aZkx2QlhZM0xsa1E?oc=5",
-      "source": "뉴스웨이",
-      "published": "2026-12-24T22:01:44+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "도시정비 수주 60조 시대...10대 건설사 곳간 두둑",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xTUg5NHZLaVNnS0M1WE1talFfMHpWYloxR01yaVdWTnFxdXViSXB5SFl0ZTJIOXd3aWRqOXo2SWZMZExQRE11QWtLWUFCazZYdWd0bTJQN3VKd3V3bWU5aEFnbmFmdXV4RUE?oc=5",
-      "source": "뉴스웨이",
-      "published": "2026-12-24T22:01:29+00:00",
-      "category": "수주"
+      "category": "금리·PF·정책"
     },
     {
       "title": "“집값 이렇게 비싼데” 내년 분양 늘리겠다는 건설사 22곳 중 단 2곳 [부동산360]",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pLWR5dV9zaW03VkcxU2pDUDJMOXJIMnkzbHZBNlhtd2otaHBGOUJENkZzSEc0bThBSDFzY2wzUXpyZDlZUXhuaEttQnJKTFFCSHJ5WXN3?oc=5",
       "source": "헤럴드경제",
       "published": "2026-12-24T22:00:00+00:00",
-      "category": "건설경기"
+      "category": "금리·PF·정책"
     },
     {
-      "title": "원전 확대하려면…NEA \"금융·공급망·인력 확충 정책 필요\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ma0pDSjQ1cEc1cmlRdDFlcl91cGtmYnlMYk1YZTRnYWg5NThlcjZySEc2Vk5xLWRUY0FJQUxTVDU4Wm42V1dybFptOEVsa1gzRDVOM3FlMjU4MlRFM3NNSNIBeEFVX3lxTFBWTDd2RzRDSktGQmJqMm9fUTIyNFE1UzFhYnJxcDVSclBVbWVoaFNEbVE2VnVVU3lIaEJPaFZXVlNSZUItMllvMWM2dzdvZ1pKOFByTmJiY1RQMTVxUnM2QTNUam10bTdfMWZCTjRsTUI1b3h1OVRYVQ?oc=5",
-      "source": "뉴시스",
-      "published": "2026-12-24T22:00:00+00:00",
-      "category": "원전·특수건축"
+      "title": "“말보다 실천, 결과로 평가받는 건축사회 만들 것”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzV29pY2hWdlZ4WjdqUURmRk9Pa21fU243Y3pCSTFIczZSZWpNNEJMa3JhNHJub3dxNXduNkpONTkyRWpnSTVOUUFPYWdQcDdtUFBHQ2xzbllwcjFrNExtWlhvMXE?oc=5",
+      "source": "용인신문",
+      "published": "2026-12-24T10:44:13+00:00",
+      "category": "건축·설계"
     },
     {
-      "title": "[리더십] 원전·반도체 쌍끌이 탄력…박정원, 두산 3대 성장축 안착",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TSDNqZ0JMNFZubGVTZWdXb0Rfb0VRSXBaVXprSEFKNldMTUFPd2xkVWV0THhnYzVLLV92SzdZOVl0THpDUTJJWHZNZnpPZTUzQWJhZ043QV9MQ19UdXBCYnBPd0psU3BtS0JaTHNoTFp2Q1Jz?oc=5",
-      "source": "파이낸셜포스트",
-      "published": "2026-12-24T22:00:00+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "해외 수주 한계 넘는다… 국내 건설사, 미국·일본 개발사업 직진",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WUVM2X2gzLXZ0MDctZXpHaVRoX3lBbGNGMXFHdVVnV1NoNzRRRnZLOG85aThkR0k0eTlYekdtOFN1MHhGZ1V3clJ3Nm5lTHZ3TkczU3dPdU1PMlRnSUQ0ZDdRbHI?oc=5",
-      "source": "Dosya Haber",
-      "published": "2026-12-24T21:38:00+00:00",
-      "category": "수주"
-    },
-    {
-      "title": "새울원자력본부 새 수장에 김종철 전 이집트 엘다바건설소장",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oajZsc0dKRlF5aXpFYkx5d21QMzZnWmtNcW51Uk42NWxmUTVTMGJRRzNEako0MjdlRGZEUnNuRjYybFVMNi1KUmt6cHZ3MFBJNzY2RXpLQmRWS09vbGt6blQ3SFRrcDR5WERyY1hB?oc=5",
-      "source": "투어코리아",
-      "published": "2026-12-24T16:28:05+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "스탠다드 리튬, LG엔솔·트라피구라와 연 2만톤 리튬 공급 계약...건설 자금 조달은 과제",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fSHNlMEhKNlVrX1dvNi1vYThsb2xFQUFTMXdMeTJCVGZ0VEM0a1pBZlFJZ1J6bmxOQWdWYjZJVmhlSUlJZGdmOXdVZ2oyTHA1VjRkT0VnV216Y2EzUWM5ZHN5NA?oc=5",
-      "source": "더구루",
-      "published": "2026-12-24T15:00:36+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "김종철 제8대 새울원자력본부장 취임",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0QUFCZ2RPOGt0WEFrOGFURGFKc3BxTXRHNjl1UWRQa3FFdnA4T3Rqd1lwWnhUeVJCeG5KU3RiSEdGVmlQZGRNM0pUdWNxd1h5a1pVbk5CSFg5TU1aaFhKSDlIMDRYQQ?oc=5",
-      "source": "KBS 뉴스",
-      "published": "2026-12-24T12:54:00+00:00",
-      "category": "원전·특수건축"
+      "title": "고우건축사사무소, 이웃돕기 후원금 500만 원 전달",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9POGdXaEJ5aGFkblRjMVNfWnBpRUZlUnVhNVJhQ3V5VXRPcm52dTlVdzBGQWdaX0xNMXVGTS1XUjRXdk9mRmhzeHlzMjFwMkk?oc=5",
+      "source": "뉴스21일간",
+      "published": "2026-12-24T10:37:42+00:00",
+      "category": "건축·설계"
     },
     {
       "title": "남양주시, 제17회 우수건축상 시상식 개최…우수건축물 6곳 선정",
@@ -289,27 +394,6 @@
       "category": "건축·설계"
     },
     {
-      "title": "한수원, 체코 신규원전 보조기기 입찰 내달부터 본격화",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MLVY4YWcxVjhOb1NCMk51NnpMN25IZDJrY1o0U3NrVEt0QURMVGJ1Tk4xSUt4RDJ0MVVwM0hmejg2S19FQmxOQzdyR0k1eEwyaTRUMUdJSUZYM0hzNk9XNzJYRlVDQXfSAWtBVV95cUxQQkdWZjg1VXZRSWRqLWx4eC1LeFhveHp3VWUyS2I3b0EtZEFpOEJHMURfSWFnMFE4WVR3aC0xcldudHNmV3FnRFNzQ3hVMUlUSTdJb2RBbEhDWk9xMTlEOGZHdlJpX2F5SHZOOA?oc=5",
-      "source": "이투뉴스",
-      "published": "2026-12-24T10:15:52+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "원자력산업계 초미의 관심 체코 신규 원전 기자재 입찰 ‘눈앞’",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RUHRTSkdvNU9oeE85czEtQmdwQUFjWnVsUmhVMzlnbWRxLUlTMEtKN09jdjBEZjF1bUtPdU9uLWNIeGk1MXlFM1Vvakc1Y0xLTjVjdzk0Q1lxWDIyM2hqOVlhc01IYVXSAWtBVV95cUxNRmN2REFnb003dlFQWWJ0TDFyY3lBRGtKWThDd0d4bHpvM2lXaWJyZXZZa3FhUDlCT042NmJsREtlOXhITEo3WEtkeng3S2Y1alZycE9QRDlUbmlMZnVtc1psQm5hUk5nQjV3cw?oc=5",
-      "source": "한국원자력신문",
-      "published": "2026-12-24T09:54:44+00:00",
-      "category": "원전·특수건축"
-    },
-    {
-      "title": "SMR 투자 2000억 몰리는데…세액공제는 1년 먼저 끝 [현장]",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTQXdPZEZYUFdyNGZGSGoxcXBVSWJqZkJmcGFOZ0VrUGp3TTA1dVBEOVRTM0RQam9YcENPeHk2UlVWSHFuR2toaUkycFBIWktBTTBRbHhValhCV3l0TGtwNHhCS2cxdE51N1NJ?oc=5",
-      "source": "뉴스저널리즘",
-      "published": "2026-12-24T08:58:27+00:00",
-      "category": "원전·특수건축"
-    },
-    {
       "title": "'공공기관 이전' 건설업계에 단비 될까",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwWmpNNFYzZkt3VGt2MzBLSjVuS0R6WmRlamFSN0NPSzZBckVQM0xTUnA2Wk11NU50ZDZTY1pqYjBpYkczVUduS21SQmVlZURsQ2NvaWJDZTAwOFA0WWMwVV9TY2V0MUE?oc=5",
       "source": "빅터뉴스",
@@ -317,115 +401,31 @@
       "category": "금리·PF·정책"
     },
     {
-      "title": "현대건설, 토목 사업 손익 일시적 감소…GTX 보강비 변수",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CWlcyVkdVRk9ReUVfcUhPNF8tZnJtWTlzYkVkV0ZpWmFfUXlqMTVuQ1VwdkwyaEVIVlppZjl2MVVXWlUzM3J1SnlyR21oYUdnRVVzS2ZYOTZ3QUN1YnlSeXE1dGQ0YzNE0gFsQVVfeXFMUGdXdGNCbm82Vi1pUlJzZ2E4MkdMdjZQWXpwMU5sVlJ6Zk9MWXh4OVBic0ZTNUVLSHRWQzRKWF9YY3BqUlFqVUtneENKdGVGNGQwRjFOZm1nX1VSY3dmUk9VOVY0czdLYjRoTmlj?oc=5",
-      "source": "블로터",
-      "published": "2026-12-24T08:30:00+00:00",
-      "category": "금리·PF·정책"
-    },
-    {
-      "title": "경주~포항 새 고속도로 건설",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UWUo4Nm1icXFQWlFTVEVUMmpXVHhtYlZRZUFLRWVFekNLLVktMlFQRHBLQXBaOGVleUVDeHBRend4anV0cTVOcXdOSFYtUE1RZkRxaG1TTlYtUS1kLUxNVVdKLW53SkQ2UDRPUA?oc=5",
-      "source": "서라벌신문",
-      "published": "2026-12-24T08:15:20+00:00",
-      "category": "금리·PF·정책"
-    },
-    {
-      "title": "전북자치도-건축사회, 재난 피해주택 신속 복구 힘 모은다",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2TkgzWkVBY0dMZGRrUHVVUW1BZ3ZhSEJSSmJfMjRoNFV1a0dzcmJudGFhcnowZ1l2Mm9kTnpSVlo5bzBEaEppS0JvZWc5U0FCaEZldXk5TTZrNWVxNWJXRG4xbDJ6S3o5V2xz?oc=5",
-      "source": "호남제일신문",
-      "published": "2026-12-24T08:08:19+00:00",
+      "title": "[제35대 회장선거 후보자 토론회③] 건축사의 지속가능한 성장방안은?…업역 확대 구체화에 방점",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCaE1HZ0M3cEJQZzFpSTZzSjV1bVQ2Ql95VHN0cDR0Qjh1eFpGaEhRQVhUNVdrZUhnSHMxVGlRbU5xX0p2WWc4cjg3MXJoTGZWcnhXajdUWXJwcjNrNnFvWGw0NFg2UUE?oc=5",
+      "source": "대한건축사협회 건축사신문",
+      "published": "2026-12-24T08:45:19+00:00",
       "category": "건축·설계"
     },
     {
-      "title": "일감 줄고 경쟁 늘고…기로에 선 건설 분업체계",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3X2dOV05tcHdwTjN5MzZNclpNaGxjV1c5VWhidFVsRFJBVXVBa1oza2NiQ0pFYWJFXzZNOUp3RHV0dkJtV3ZXaVkzZXVUN3BteWx6S3FxNENmUlRycXNHMg?oc=5",
-      "source": "뉴스토마토",
-      "published": "2026-12-24T07:31:08+00:00",
-      "category": "금리·PF·정책"
+      "title": "강남대 건축공학과 팀 '2026년 콘크리트 기술경연대회' 국가기술표준원장상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Wcm9SRlpmWl81d3FseXoyMjdDY01uQmFiQUl5c1dvVFljdDN2WmVVTjVJZlVISmh1eWFKZHpDU1JrRFo1X1ItVGNqUFI1Q1BNOXlfbTZCeW42YXBMdEl2YXZCMGJ5d9IBaEFVX3lxTE5pOUh4VlNOQnQ1Qjkxc1MzM3IwR09DRU9lNlY4NHVUS0lHa0l3VjNWUFdEYVRncjhMcUd1eS1oQ1lGbjlzT2FGUkxXS2E1dm54Tl9rSHVxcVNEYi1RREVGN0tFM0pJbmxk?oc=5",
+      "source": "Usline(유스라인)",
+      "published": "2026-12-24T07:57:31+00:00",
+      "category": "건축·설계"
+    },
+    {
+      "title": "대관령 풍경을 집 안으로···‘리저브용평’에 담긴 30년 건축 노하우",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xT01ySXo2bWtNZ2R0TVFZcm9XRFNqZE0tNTVxajdVUjZpeDAyRkpkTUIyZkd4MUllVzF3Q3JLODZnakwxZldiSDdtUW9PUTFudG9tdTRBeWo4Wmc0aVFmdm5qUUR1MUpnUmdGbWZwNF_SAXRBVV95cUxORXpNdFA1X3FkU1ZTWGlubTZ6Tl9DTERMNF9wb2NVNm5USnB5M0k4NDF2cTZlQndTWW1RWkd6M0I2OXU0UDVoQ2ZkMTRqU2lHQVIzU254TmlkbWtPOURTVWhBYWFkZE9UcHJDV0cxVmVmTmtSNg?oc=5",
+      "source": "이뉴스투데이",
+      "published": "2026-12-24T07:55:00+00:00",
+      "category": "건축·설계"
     },
     {
       "title": "김제시, 두산 3992억원 증설투자 지원 본격화…내년 2월 착공 목표",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIbVgyOG1VQ2NJcVpGelZtMV9QY0VIYXR6SXZCVWxDeWFrSUhhRjV5ZUpzX3BldjFiMnpRN2xXYzNncVpVYVhxQ0x5RGh3VEprMUZGWlg0REpDQWFWUDd6LXdFdw?oc=5",
       "source": "더펜뉴스",
       "published": "2026-12-24T07:05:11+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "아이파크현대산업개발, 파주·순천 4769억 수주에 금융보증 1930억",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PcERwNE1TSFhMRGRDamdMbzVRdFBxZWR4T3B5WE4xZTRpbUJ4d2QydXpXdktyOTlZVnQyMTY1cngtNkpVTG5JYkQxTzdfbTREbXZYVnhHZ1d5NG9aa3VCVnR4cVNWZ9IBakFVX3lxTFBkeXFvV2lPX2V4SmN2NklFcmZScXRBVWlPOWJqeUx2MW1rMGdxN0xiOENORVNaQ0tKVUp3Nkh0bEtnOTE5bWpNc2pMQmNpNndsbHUtUXc2RUZELXlhLWV5VEtObFZ4UmEzbHc?oc=5",
-      "source": "센트럴경제",
-      "published": "2026-12-24T07:01:59+00:00",
-      "category": "금리·PF·정책"
-    },
-    {
-      "title": "PF대출 대신 회사채… HUG, 임대리츠 금리부담 낮춘다",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kMmQ1YUs4alUwazI0X2lkNXR4cGxvRlNxazZKVjIxTHVsS0JMcDkyZ3NMdkdJWXNoUTNfc3dfZENLMlBiSUd6b1ZJSU5QQnlrclBJM0x5QUd1UQ?oc=5",
-      "source": "파이낸셜뉴스",
-      "published": "2026-12-24T06:54:44+00:00",
-      "category": "금리·PF·정책"
-    },
-    {
-      "title": "SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 신용공여 현대건설 숨통",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEpaZXpCS2Q0MVRjWGVqSGpvcy1XX1dfUEtfYUZ6WFBIbjZVTHpHdHQ2dm5GeDdfN3NWY0QzOVJqbWM4WndObTkwTUpNTExZdEVqSndPMmdIQ3FkZWRfU1dySEg5dXBwTTNuVmdGQ0dZMGNycUUtSUE1bWFmWmp0N2puSC3SAZgBQVVfeXFMTmJZWmNseGRoak9VSVpVWU1LdEhxVDA2aTFXc1Qya3BfclZUMUVjQnhhY1laQkhhRW9MT3I0YzhYNVJzdklxT09lUXh2V0dxdlJSczFLdWNEV1NRbzZZUW5CVDJnNWpsWVNuSllIV0VmSzhVMVBCVlpNdTdpb0hLQl92NzlZeWh1LUZ2UEhGOHVkY0pzMV9Sdlk?oc=5",
-      "source": "Chosunbiz",
-      "published": "2026-12-24T06:47:00+00:00",
-      "category": "금리·PF·정책"
-    },
-    {
-      "title": "전남대 건축디자인학과, 2026년 전국건축공모전서 잇단 수상",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTd1JhREoteGxVQ0dJc3BLWTBiUFdCaDgxNk1UamtNbDlsTVRMWm9JNkQ1UTNEelM0bHZIa3dCTGVTUGFjUVhhZDBsM2JqS1laSjlWTklpSDc0MWwzZzk0S0QtZGRSbEkxcldiQ9IBcEFVX3lxTE9sOXdNbXlPTnJNaktJOFJfTUhsX2pqRlkxaHJSWU5kVUZYRFVmWUtydTBTWW9yLWdxaExyUVVObnVTWjJFcVJDS1FQNW1pX2tENjZXS3hOdEQyWXVXSDc5UEZ3bE1yRXNoejE5VzJLSjk?oc=5",
-      "source": "뉴스라운드",
-      "published": "2026-12-24T06:33:53+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "양양에 255억 원 규모 문화·교육 복합센터 들어선다…설계 확정, 2029년 12월 개관 목표",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAydHpyUWotOVVIVnQwTmdtdnJiUzJnLTVMeDhyMER5VGNTbTdjeE9aYV80NnJtMDJSdVlwelhKemJZSjdEYXloQl9iSjRGM0FwRHJxSDR5SXFLdEx1a25McU9kaw?oc=5",
-      "source": "쿠키뉴스",
-      "published": "2026-12-24T02:34:42+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "홍성군, 우수 공공건축물 건립 유공 기관표창 수상",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50c0FIbkRSUko1LUplNDRyMzh3aU9xSlhLXzlWZmR0T3BJRURFYzRXYjR0TUdlN29oYkEwajZvcHhjUUc3RUNvRDJDa1BmVlJEM0NxVEtMX0l1LUpVaUgyRDhhTGhzVWJfNnZObQ?oc=5",
-      "source": "이론경제",
-      "published": "2026-12-24T00:50:37+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "홍성군, 충남도 우수 공공건축물 건립 유공 기관표창 수상",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUZHVlWWN6RWRxcmxKYmtxYzQwSnN1TG9HM3VBektvRGE1SnNpdlB1OUZGX0xobEpqN09NT3VwYjloUDdiN1hBVUdSVEVXMGNXbEs2WXd5X3J5ZzE2QmR6Y3pWaDVKT25jSjFFTUljZ0fSAXRBVV95cUxOdDhkb01qei1WbjNBNjRfNmNCVHlXWncwS2pGeTczQzg2WnZLV0J3d0JFR1JFT2hKVmdaYXMwdkM3R1VMbmZ3V1FPbTJJSDRuR1BXeVUwQ1liUEVaTDJYN0duWm1pMlF2dGhxaVpFRVIyQkM0Tw?oc=5",
-      "source": "뉴스워커",
-      "published": "2026-12-24T00:39:00+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "경주시, 복합문화도서관 설계 완료…2027년 3월 착공",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vRWkxdXh4LTJ4WTNsdDRLaTBVUzQ3cGxFRmRFREtVZlZLakpPaldHUXEzUHl0eVJqYkt0MDRxNmQtM25nRGFRX0p0amdwS1RyUmFTLXVjMTRCTjlUVFktSjRNOEI?oc=5",
-      "source": "매일일보",
-      "published": "2026-12-23T23:43:40+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "세종 평생교육원 '녹색건축' 국토부장관상",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0Y2dQY0FVWlNIb0hCQjBPekhDWGpvNng2RmFRNXEwYmZOVHFDTWc2UFU1UVdrR2NSc2JWZE5MUjJ5UlUtWTRzOEJYdDlWeWJ2?oc=5",
-      "source": "CTN",
-      "published": "2026-12-23T23:01:59+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "[2026년을 빛낸 건축사사무소] 길종합건축사사무소엔지니어링",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0VzRVemUtZDd1b3BRWTIwWmVoVFpLcUlfQ190eUVRZnNOYldCUEZkMzcyVER1R3IzMFhST3VRbGFiZ1prTEc1dGtrYXBfWmRXR0JScjJ5OEdZaXRKSGJJaE1BXzJrc2E0dlNIYzVTaDZubFha?oc=5",
-      "source": "대한경제",
-      "published": "2026-12-23T21:00:43+00:00",
-      "category": "건축·설계"
-    },
-    {
-      "title": "양양군 의기양양 커뮤니티복합센터 설계 확정",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SVEtDTFdUd0huaGdHSUwySnNCVUJrQkZST2c3STJpWHdvdWhiMFZsYWVVX0JseW9jRmNaRHMtQ01qTzVUR0ZPN3FkMF9idG1NQWdocDYzbmxHQkRDMU1LZF94ZzNCQ2c?oc=5",
-      "source": "강원도민일보",
-      "published": "2026-12-23T15:02:01+00:00",
       "category": "건축·설계"
     }
   ]
